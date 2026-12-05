@@ -1,0 +1,17 @@
+[book]
+title = "Bobine team documentation"
+language = "en"
+src = "."
+
+[build]
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "light"
+git-repository-url = "https://github.com/FantasmaGlad/bobine-collaboration"
+edit-url-template = "https://github.com/FantasmaGlad/bobine-collaboration/edit/main/{path}"
+site-url = "/"
+theme = "site/theme"
+additional-css = ["site/style.css"]
+no-section-label = true

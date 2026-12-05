@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+out=${1:?usage: site/build.sh OUTPUT_DIR}
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+
+site/check-summary.sh
+
+src=$(mktemp -d)
+trap 'rm -rf "$src"' EXIT
+git ls-files -z | tar --null -T - -cf - | tar -x -C "$src"
+rm -rf "$src/.github"
+mkdir -p "$out"
+mdbook build "$src" --dest-dir "$(realpath "$out")"
+rm -rf "$out/book.toml" "$out/site/build.sh" "$out/site/check-summary.sh" \
+  "$out/site/theme" "$out/site/style.css"

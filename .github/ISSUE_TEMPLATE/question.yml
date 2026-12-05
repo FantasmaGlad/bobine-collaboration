@@ -1,0 +1,15 @@
+name: Question
+description: Something the documentation does not answer.
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where you looked
+      description: The file you expected to hold the answer.
