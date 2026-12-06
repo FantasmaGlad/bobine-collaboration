@@ -20,7 +20,7 @@ Decisions in force, one line each, with what was set aside. A replaced decision 
 | Cinema: title and description without a frame at the top left; themes without gradients | centered frame, gradients |
 | bobine-packages, BobineWeb and homebrew-bobine published for reading only | AGPL |
 | Wi-Fi left to the native system settings | managing Wi-Fi from Bobine |
-| Minimal bobine.fit in French and English: home, commands, API, legal, security, install.ps1; GitHub and GitLab marks in header and footer | blog, extra documentation |
+| Minimal bobine.fit in French and English: home, commands, API, legal, privacy, install.ps1; GitHub and GitLab marks in header and footer | blog, extra documentation |
 | Signage plays in the web engine (preload, double buffer); conversion at import (WebP or PNG, MP4) | a native Rust player |
 | Favicon and web manifest per channel; right-click shortcuts from one list (app/quick_actions.py) | a favicon per screen |
 | Visuals apart from coach backgrounds, on one core (app/media_assets/): /api/backgrounds and /api/visuals | visuals inside coach backgrounds |
