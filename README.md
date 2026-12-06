@@ -48,10 +48,10 @@ Ask, propose or report through an issue. Change a document through a pull reques
 
 | Website | Content |
 | :--- | :--- |
-| [bobine.fit](https://bobine.fit) | website |
-| [docs.bobine.fit](https://docs.bobine.fit) | documentation |
-| [packages.bobine.fit](https://packages.bobine.fit) | Linux packages |
-| [security.bobine.fit](https://security.bobine.fit) | security contact |
+| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="">&nbsp;None[bobine.fit](https://bobine.fit) | website |
+| <img src="docs/icons/bobine-collaboration.png" width="20" height="20" valign="middle" alt="">&nbsp;None[docs.bobine.fit](https://docs.bobine.fit) | documentation |
+| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="">&nbsp;None[packages.bobine.fit](https://packages.bobine.fit) | Linux packages |
+| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="">&nbsp;None[security.bobine.fit](https://security.bobine.fit) | security contact |
 
 ## Related repositories
 
@@ -62,7 +62,7 @@ Ask, propose or report through an issue. Change a document through a pull reques
 | <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-packages">&nbsp;[bobine-packages](https://github.com/FantasmaGlad/bobine-packages) | Linux package repositories |
 | <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="homebrew-bobine">&nbsp;[homebrew-bobine](https://github.com/FantasmaGlad/homebrew-bobine) | macOS Homebrew tap |
 | <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-security">&nbsp;[bobine-security](https://github.com/FantasmaGlad/bobine-security) | security contact page |
-| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-collaboration">&nbsp;[bobine-collaboration](https://github.com/FantasmaGlad/bobine-collaboration) | documentation and work tracking |
+| <img src="docs/icons/bobine-collaboration.png" width="20" height="20" valign="middle" alt="bobine-collaboration">&nbsp;[bobine-collaboration](https://github.com/FantasmaGlad/bobine-collaboration) | documentation and work tracking |
 
 ## License
 
