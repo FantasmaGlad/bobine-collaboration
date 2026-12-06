@@ -48,10 +48,10 @@ Ask, propose or report through an issue. Change a document through a pull reques
 
 | Website | Content |
 | :--- | :--- |
-| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="">&nbsp;None[bobine.fit](https://bobine.fit) | website |
-| <img src="docs/icons/bobine-collaboration.png" width="20" height="20" valign="middle" alt="">&nbsp;None[docs.bobine.fit](https://docs.bobine.fit) | documentation |
-| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="">&nbsp;None[packages.bobine.fit](https://packages.bobine.fit) | Linux packages |
-| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="">&nbsp;None[security.bobine.fit](https://security.bobine.fit) | security contact |
+| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="">&nbsp;[bobine.fit](https://bobine.fit) | website |
+| <img src="docs/icons/bobine-collaboration.png" width="20" height="20" valign="middle" alt="">&nbsp;[docs.bobine.fit](https://docs.bobine.fit) | documentation |
+| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="">&nbsp;[packages.bobine.fit](https://packages.bobine.fit) | Linux packages |
+| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="">&nbsp;[security.bobine.fit](https://security.bobine.fit) | security contact |
 
 ## Related repositories
 
