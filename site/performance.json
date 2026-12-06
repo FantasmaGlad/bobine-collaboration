@@ -1,0 +1,195 @@
+{
+  "before": "Stable 6.0.0",
+  "after": "Canary 7.0.0",
+  "measures": [
+    {
+      "id": "server-start",
+      "name": "Server start",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 1112,
+      "after": 1031
+    },
+    {
+      "id": "catalog-first-page",
+      "name": "Catalog, first page of 100",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 15.5,
+      "after": 6.5
+    },
+    {
+      "id": "catalog-page-30",
+      "name": "Catalog, page 30",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 16.1,
+      "after": 6.9
+    },
+    {
+      "id": "word-search",
+      "name": "Search for one word",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 51.3,
+      "after": 9.5
+    },
+    {
+      "id": "phrase-search",
+      "name": "Search for a phrase",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 59.6,
+      "after": 10.5
+    },
+    {
+      "id": "radio-search",
+      "name": "Search in the radio library",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 50.2,
+      "after": 13.7
+    },
+    {
+      "id": "health",
+      "name": "Health check",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 17.1,
+      "after": 17.5
+    },
+    {
+      "id": "health-under-load",
+      "name": "Health check during five continuous searches",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 211,
+      "after": 190
+    },
+    {
+      "id": "outputs",
+      "name": "Outputs list",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 6.3,
+      "after": 6.7
+    },
+    {
+      "id": "videos",
+      "name": "Videos, first 100",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 6.5,
+      "after": 6.2
+    },
+    {
+      "id": "playlists",
+      "name": "Playlists",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 7.3,
+      "after": 6.6
+    },
+    {
+      "id": "schedule",
+      "name": "Schedule",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 24.3,
+      "after": 24.8
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "unit": "ms",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 3.6,
+      "after": 3.5
+    },
+    {
+      "id": "peak-memory",
+      "name": "Peak memory of the server",
+      "unit": "MB",
+      "context": "Linux desktop, library of 3 000 tracks and 800 videos",
+      "evidence": "Median of three alternating passes",
+      "before": 145.0,
+      "after": 148.3
+    },
+    {
+      "id": "android-app-start",
+      "name": "Android application start, time to bind",
+      "unit": "ms",
+      "context": "Android TV device",
+      "evidence": "System trace, one run per version",
+      "before": 1054,
+      "after": 66
+    },
+    {
+      "id": "video-metadata",
+      "name": "Reading the metadata of one MP4 video",
+      "unit": "ms",
+      "context": "Android TV device",
+      "evidence": "Timed on the device, per call",
+      "before": 500,
+      "after": 16
+    },
+    {
+      "id": "schedule-two-months",
+      "name": "Schedule, two months of entries",
+      "unit": "ms",
+      "context": "Linux desktop",
+      "evidence": "Timed in the server process",
+      "before": 150,
+      "after": 50
+    },
+    {
+      "id": "back-to-radio-library",
+      "name": "Going back to the radio library",
+      "unit": "ms",
+      "context": "Chrome on a Linux desktop, processor slowed four times",
+      "evidence": "Navigation inside the application, content stable",
+      "before": 237,
+      "after": 122
+    },
+    {
+      "id": "back-to-schedule",
+      "name": "Going back to the schedule",
+      "unit": "ms",
+      "context": "Chrome on a Linux desktop, processor slowed four times",
+      "evidence": "Navigation inside the application, content stable",
+      "before": 301,
+      "after": 123
+    },
+    {
+      "id": "tv-catalog",
+      "name": "Catalog, first page of 100, on a television",
+      "unit": "ms",
+      "context": "32-bit Android TV device over Wi-Fi, 103 items",
+      "evidence": "Median of repeated requests on 2026-12-05, before the latest changes",
+      "before": null,
+      "after": 201
+    },
+    {
+      "id": "tv-outputs",
+      "name": "Outputs list on a television",
+      "unit": "ms",
+      "context": "32-bit Android TV device over Wi-Fi, radio playing",
+      "evidence": "Median of repeated requests on 2026-12-05, before the latest changes",
+      "before": null,
+      "after": 127
+    }
+  ]
+}

@@ -6,6 +6,7 @@
 
 - [Overview](docs/overview.md)
 - [Status](docs/status.md)
+- [Performance](docs/performance.md)
 - [Roadmap](docs/roadmap.md)
 - [Decisions](docs/decisions.md)
 - [Releases](docs/releases/README.md)
