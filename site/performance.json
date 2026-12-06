@@ -178,7 +178,7 @@
       "name": "Catalog, first page of 100, on a television",
       "unit": "ms",
       "context": "32-bit Android TV device over Wi-Fi, 103 items",
-      "evidence": "Median of 15 requests on 2026-12-05, before the latest changes",
+      "evidence": "Median of repeated requests on 2026-12-05, before the latest changes",
       "before": null,
       "after": 201
     },
@@ -187,7 +187,7 @@
       "name": "Outputs list on a television",
       "unit": "ms",
       "context": "32-bit Android TV device over Wi-Fi, radio playing",
-      "evidence": "Median of 15 requests on 2026-12-05, before the latest changes",
+      "evidence": "Median of repeated requests on 2026-12-05, before the latest changes",
       "before": null,
       "after": 127
     }
