@@ -44,15 +44,25 @@ Read [docs/overview.md](docs/overview.md), then [docs/status.md](docs/status.md)
 
 Ask, propose or report through an issue. Change a document through a pull request, one subject each. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Repositories
+## Related websites
+
+| Website | Content |
+| :--- | :--- |
+| [bobine.fit](https://bobine.fit) | website |
+| [docs.bobine.fit](https://docs.bobine.fit) | documentation |
+| [packages.bobine.fit](https://packages.bobine.fit) | Linux packages |
+| [security.bobine.fit](https://security.bobine.fit) | security contact |
+
+## Related repositories
 
 | Repository | Content |
 | :--- | :--- |
 | <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="Bobine">&nbsp;[Bobine](https://github.com/FantasmaGlad/Bobine) | application |
-| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="BobineWeb">&nbsp;[BobineWeb](https://github.com/FantasmaGlad/BobineWeb) | website, [bobine.fit](https://bobine.fit) |
-| <img src="docs/icons/linux.svg" width="20" height="20" valign="middle" alt="bobine-packages">&nbsp;[bobine-packages](https://github.com/FantasmaGlad/bobine-packages) | package repositories, [packages.bobine.fit](https://packages.bobine.fit) |
-| <img src="docs/icons/homebrew.svg" width="20" height="20" valign="middle" alt="homebrew-bobine">&nbsp;[homebrew-bobine](https://github.com/FantasmaGlad/homebrew-bobine) | Homebrew tap |
-| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-security">&nbsp;[bobine-security](https://github.com/FantasmaGlad/bobine-security) | security contact page, [security.bobine.fit](https://security.bobine.fit) |
+| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="BobineWeb">&nbsp;[BobineWeb](https://github.com/FantasmaGlad/BobineWeb) | website |
+| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-packages">&nbsp;[bobine-packages](https://github.com/FantasmaGlad/bobine-packages) | Linux package repositories |
+| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="homebrew-bobine">&nbsp;[homebrew-bobine](https://github.com/FantasmaGlad/homebrew-bobine) | macOS Homebrew tap |
+| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-security">&nbsp;[bobine-security](https://github.com/FantasmaGlad/bobine-security) | security contact page |
+| <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-collaboration">&nbsp;[bobine-collaboration](https://github.com/FantasmaGlad/bobine-collaboration) | documentation and work tracking |
 
 ## License
 
