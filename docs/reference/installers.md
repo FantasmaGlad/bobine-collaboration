@@ -5,7 +5,7 @@
 | .deb amd64, arm64 | install, /api/health, refusal on Debian 12 and Ubuntu 22.04 | tray, screen, a real desktop |
 | .rpm, .pkg.tar.zst | install and start on Fedora and Arch x86_64; aarch64 pacman: archive only | a real desktop |
 | .exe x64, ARM64 | silent install, /api/health, uninstall | SmartScreen, a real ARM PC |
-| .dmg Apple Silicon | mount, ad hoc signature, /api/health | Gatekeeper; no Intel build |
+| .dmg Apple Silicon, Intel | mount, ad hoc signature, /api/health | Gatekeeper |
 | phone and TV APKs | ABI, 16 KB alignment, signature, start on an x86_64 emulator | ARM devices, 32-bit TV, remote |
 
 ## Rules

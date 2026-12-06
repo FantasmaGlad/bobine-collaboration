@@ -1,6 +1,6 @@
 # Website
 
-bobine.fit is a static site, Vite, React and TypeScript rendered to dist/ at build time, served by GitHub Pages behind a CDN. No server dependency, no cookie, no localStorage, no analytics. It stays minimal by decision: home, commands, API, legal and security pages in French and English, and install.ps1.
+bobine.fit is a static site, Vite, React and TypeScript rendered to dist/ at build time, served by GitHub Pages behind a CDN. No server dependency, no cookie, no localStorage, no analytics. It stays minimal by decision: home, commands, API, legal and privacy pages in French and English, and install.ps1.
 
 | Domain | Folder | Role |
 | :--- | :--- | :--- |
