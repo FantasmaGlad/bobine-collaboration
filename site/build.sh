@@ -14,4 +14,5 @@ rm -rf "$src/.github"
 mkdir -p "$out"
 mdbook build "$src" --dest-dir "$(realpath "$out")"
 rm -rf "$out/book.toml" "$out/site/build.sh" "$out/site/check-summary.sh" \
+  "$out/site/charts.py" "$out/site/test_charts.py" \
   "$out/site/theme" "$out/site/style.css"
