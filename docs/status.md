@@ -1,8 +1,8 @@
 # Status
 
-Last update: 2026-12-08, checked against Bobine main at bad003ce.
+Last update: 2026-12-08, checked against Bobine main at a8bd37fc.
 
-Bobine 7.0.0 is the latest Stable, released on 2026-12-08: faster catalog and full-text search, an interface that shows known data at once, native remote and gamepad input on desktop systems, backgrounds on every output, a macOS image for Intel and a phone APK that includes x86_64. It passed the test suite and CI on every installer, and its last Canary ran on a 32-bit Chromecast with Google TV; it was not validated in full on real hardware. See [releases/7.0.0.md](releases/7.0.0.md). The APT, DNF and pacman repositories and the Homebrew cask serve 7.0.0, the cask for both Mac architectures; the GitLab copies of every repository are in service. main stays at 7.0.0 until the next version is opened; Canary is built on every code push and Beta on demand.
+Bobine 7.0.0 is the latest Stable, released on 2026-12-08: faster catalog and full-text search, an interface that shows known data at once, native remote and gamepad input on desktop systems, backgrounds on every output, a macOS image for Intel and a phone APK that includes x86_64. It passed the test suite and CI on every installer, and its last Canary ran on a 32-bit Chromecast with Google TV; it was not validated in full on real hardware. See [releases/7.0.0.md](releases/7.0.0.md). The APT, DNF and pacman repositories and the Homebrew cask serve 7.0.0, the cask for both Mac architectures; the GitLab copies of every repository are in service. main is at 7.0.1 since the release; Canary is built on every code push and Beta on demand.
 
 The work planned next is in [roadmap.md](roadmap.md).
 
