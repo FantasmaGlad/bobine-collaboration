@@ -13,6 +13,4 @@ One fact lives in one file. Before you add a fact, find the file that owns it; t
 | [releases/](releases/) | one page per published Stable: notes, pull requests, checks |
 | [reference/](reference/) | lasting technical facts, one file per subject |
 
-Meeting notes live in [notes/](../notes/).
-
 There is no change log: git history and merged pull requests are the record. A finished item leaves the roadmap; what remains to test on real hardware goes to the status page.

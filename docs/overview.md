@@ -34,7 +34,7 @@ Three fixed, isolated outputs: Wired (cable), Network 1 (network) and Network 2 
 
 ## Trust model
 
-Bobine trusts the local network and has no accounts or passwords. Clients outside the private networks are refused, even behind a proxy, unless allowed by BOBINE_ALLOWED_NETWORKS; untrusted hosts are refused, so DNS rebinding reads and writes nothing; writes and WebSockets are accepted from the same origin only. Access from outside the local network is outside the model and would require an authentication decided by the maintainer. Details: [reference/threat-model.md](reference/threat-model.md).
+Bobine trusts the local network and has no accounts or passwords. Clients outside the private networks are refused, even behind a proxy, unless allowed by BOBINE_ALLOWED_NETWORKS; untrusted hosts are refused, so DNS rebinding reads and writes nothing; writes and WebSockets are accepted from the same origin only. Access from outside the local network is outside the model and would require an authentication, decided before any code. Details: [reference/threat-model.md](reference/threat-model.md).
 
 ## Channels
 

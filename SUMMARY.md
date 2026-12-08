@@ -1,6 +1,6 @@
 # Summary
 
-[Bobine team documentation](README.md)
+[Bobine project documentation](README.md)
 
 # Project
 
@@ -27,9 +27,8 @@
   - [Packages](docs/reference/packages.md)
   - [Website](docs/reference/website.md)
   - [Downloads](docs/reference/downloads.md)
-- [Meeting notes](notes/README.md)
 
-# Team
+# Rules
 
 - [Collaboration rules](COLLABORATION.md)
 - [Contributing](CONTRIBUTING.md)

@@ -20,7 +20,7 @@ After a merge, the branch is deleted on the server and locally, and the local ma
 
 Versions read X.Y.Z and follow the OpenSSL policy. MAJOR breaks a compatibility: a published API or command, a configuration or data format, a minimum system. MINOR adds without breaking. PATCH fixes bugs and security issues only. A number never goes back. Tags and package versions carry no date; a release title reads Bobine X.Y.Z (YYYY-MM-DD), the UTC day of the build.
 
-A release, a publication on a channel, a security advisory, a new dependency and a change to a published format (API, configuration, addresses) need the maintainer's approval.
+A release, a publication on a channel, a security advisory, a new dependency and a change to a published format (API, configuration, addresses) need the approval of the license holder.
 
 ## Pull requests
 
@@ -46,7 +46,7 @@ A pure core, categories, implementations. Rules and calculations live in pure fu
 
 Thin edges: routes, commands and components translate only. A business rule is written once and every interface (API, bobine command, frontend, Android, site) uses it. A shared value lives in one place. Data drives lists and choices.
 
-A reassigned variable and its readers stay in the same module. No swallowed error: a tolerated failure is logged, a failure that would leave a wrong state stops the operation. No new dependency without a written justification (need, alternatives, maintenance, license compatible with AGPL-3.0, weight on each profile) and the maintainer's agreement.
+A reassigned variable and its readers stay in the same module. No swallowed error: a tolerated failure is logged, a failure that would leave a wrong state stops the operation. No new dependency without a written justification (need, alternatives, maintenance, license compatible with AGPL-3.0, weight on each profile) and the agreement of the license holder.
 
 ## Platforms
 
@@ -54,7 +54,7 @@ Bobine runs on four profiles: Android and Android TV, Linux desktop, Windows, ma
 
 ## Security
 
-The threat model comes before the code. Bobine trusts the local network and has no accounts; any new route, command or network opening says whether it stays inside that model. Access from outside the local network requires an authentication the maintainer decides.
+The threat model comes before the code. Bobine trusts the local network and has no accounts; any new route, command or network opening says whether it stays inside that model. Access from outside the local network requires an authentication, decided before any code.
 
 Inputs are bounded at the boundary: bodies, uploads, archives, media, configuration and remote replies, by size, type, depth and path. Every path resolves under its root; nothing is written outside the data folders. Processes get argument lists, binaries by known path, a timeout and bounded output. Every served response carries security headers; an artifact is installed only after its signed checksum is checked; no response returns an internal path, a trace or a secret.
 
