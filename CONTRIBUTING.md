@@ -1,6 +1,6 @@
 # Contributing
 
-Anyone may read this repository. Members of the Bobine team change it through pull requests to main; others propose changes through an issue first. Every change follows [COLLABORATION.md](COLLABORATION.md).
+Anyone may read this repository. A change starts with an issue and lands through a pull request to main. Every change follows [COLLABORATION.md](COLLABORATION.md).
 
 One subject per pull request, on a branch named docs/short-topic.
 
@@ -13,8 +13,6 @@ One fact lives in one file; the others link to it. The [documentation map](docs/
 A new page gets its line in SUMMARY.md at the root, or the site build fails. Link to a folder, not to its README.md.
 
 A decision gets one line in [docs/decisions.md](docs/decisions.md): the rule and what was set aside. The discussion stays in its issue.
-
-A meeting gets one file in [notes/](notes/), named YYYY-MM-DD-topic.md: who attended, what was decided, who does what.
 
 Never add a secret, password, token, local path or personal data. See [SECURITY.md](SECURITY.md).
 

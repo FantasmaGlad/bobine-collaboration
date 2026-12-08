@@ -5,7 +5,7 @@
 <h1 align="center">bobine-collaboration</h1>
 
 <p align="center">
-  Documentation and work tracking shared by the Bobine team.
+  Bobine project documentation.
 </p>
 
 <p align="center">
@@ -38,7 +38,6 @@ Read [docs/overview.md](docs/overview.md), then [docs/status.md](docs/status.md)
 | [docs/decisions.md](docs/decisions.md) | decisions in force, by subject |
 | [docs/releases/](docs/releases/) | one page per published Stable release |
 | [docs/reference/](docs/reference/) | lasting technical facts, one file per subject |
-| [notes/](notes/) | meeting notes |
 
 ## Working together
 
@@ -62,7 +61,7 @@ Ask, propose or report through an issue. Change a document through a pull reques
 | <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-packages"> [bobine-packages](https://github.com/FantasmaGlad/bobine-packages) | Linux package repositories |
 | <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="homebrew-bobine"> [homebrew-bobine](https://github.com/FantasmaGlad/homebrew-bobine) | macOS Homebrew tap |
 | <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-security"> [bobine-security](https://github.com/FantasmaGlad/bobine-security) | security contact page |
-| <img src="docs/icons/bobine-collaboration.png" width="20" height="20" valign="middle" alt="bobine-collaboration"> [bobine-collaboration](https://github.com/FantasmaGlad/bobine-collaboration) | documentation and work tracking |
+| <img src="docs/icons/bobine-collaboration.png" width="20" height="20" valign="middle" alt="bobine-collaboration"> [bobine-collaboration](https://github.com/FantasmaGlad/bobine-collaboration) | project documentation |
 
 ## License
 

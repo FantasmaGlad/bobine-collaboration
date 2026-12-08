@@ -23,7 +23,7 @@ The version and channel of Bobine, the system and its version, the steps to repr
 
 ## What happens next
 
-The goals are an acknowledgment within 7 days and disclosure with the fix within 90 days by default. They are goals, not promises: the project has a single maintainer. You are told when the fix is released and credited in the advisory unless you ask not to be.
+The targets are an acknowledgment within 7 days and disclosure with the fix within 90 days by default. You are told when the fix is released and credited in the advisory unless you ask not to be.
 
 ## Scope
 
@@ -39,4 +39,4 @@ Good-faith research is welcome. Test only on installations you own. Do not acces
 
 ## This repository
 
-This repository is public documentation. It never holds a secret, a password, a token, a private key, a local path of a contributor's machine or personal data. If you find one, report it privately as above: it is revoked first, then removed from the history.
+This repository is public documentation. It never holds a secret, a password, a token, a private key, a local path or personal data. If you find one, report it privately as above: it is revoked first, then removed from the history.
