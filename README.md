@@ -33,7 +33,7 @@ Read [docs/overview.md](docs/overview.md), then [docs/status.md](docs/status.md)
 | :--- | :--- |
 | [docs/overview.md](docs/overview.md) | what Bobine is, how it is built, the behaviors that must not break |
 | [docs/repositories.md](docs/repositories.md) | every repository, what it holds, how it is protected |
-| [docs/status.md](docs/status.md) | current state, pending decisions, what is not verified |
+| [docs/status.md](docs/status.md) | current state and test coverage |
 | [docs/roadmap.md](docs/roadmap.md) | work planned, in order |
 | [docs/decisions.md](docs/decisions.md) | decisions in force, by subject |
 | [docs/releases/](docs/releases/) | one page per published Stable release |
