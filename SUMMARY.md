@@ -11,7 +11,6 @@
 - [Decisions](docs/decisions.md)
 - [Releases](docs/releases/README.md)
   - [7.0.0](docs/releases/7.0.0.md)
-  - [6.0.0](docs/releases/6.0.0.md)
 - [Repositories](docs/repositories.md)
 - [Documentation map](docs/README.md)
 
