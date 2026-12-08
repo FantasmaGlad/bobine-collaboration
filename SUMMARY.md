@@ -1,6 +1,6 @@
 # Summary
 
-[Bobine project documentation](README.md)
+[Introduction](README.md)
 
 # Project
 
