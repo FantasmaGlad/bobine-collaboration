@@ -35,7 +35,7 @@ Read [docs/overview.md](docs/overview.md), then [docs/status.md](docs/status.md)
 | [docs/repositories.md](docs/repositories.md) | every repository, what it holds, how it is protected |
 | [docs/status.md](docs/status.md) | current state, pending decisions, what is not verified |
 | [docs/roadmap.md](docs/roadmap.md) | work planned, in order |
-| [docs/decisions.md](docs/decisions.md) | decisions in force, one line each |
+| [docs/decisions.md](docs/decisions.md) | decisions in force, by subject |
 | [docs/releases/](docs/releases/) | one page per published Stable release |
 | [docs/reference/](docs/reference/) | lasting technical facts, one file per subject |
 | [notes/](notes/) | meeting notes |
