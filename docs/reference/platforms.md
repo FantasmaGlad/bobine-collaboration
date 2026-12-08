@@ -7,9 +7,9 @@ Every system change is designed for the four profiles; a profile is validated on
 | Android and TV | APK through Chaquopy | seccomp-bpf, media on slow FUSE external storage, database on internal storage; Python 3.11 on 32-bit TVs |
 | Linux desktop | deb, rpm, pacman | non-root session, X11 or Wayland, XDG tray, systemctl --user |
 | Windows | Inno Setup | no console (CREATE_NO_WINDOW), self-repairing installer |
-| macOS | .dmg, Apple Silicon only | LaunchAgent, caffeinate |
+| macOS | .dmg, one for Apple Silicon and one for Intel | LaunchAgent, caffeinate |
 
-Every system detection has a fallback (None or a default), never a 500. Android is detected only by app.utils.android_runtime.is_android(): the 3.11 runtime of the TV does not answer Android. The Android profile runs Pydantic 1 and FastAPI 0.99 while CI runs v2: code goes through utils/_pydantic_compat, never Query(pattern=...) nor a str | bool union in a response; the backend-android-compat job runs the whole suite under that profile.
+Every system detection has a fallback (None or a default), never a 500. Android is detected only by app.utils.android_runtime.is_android(): the 3.11 runtime of the TV does not answer Android. Since 7.0.0 the Android profile runs Pydantic 2 with its compiled core, like the desktop; the backend-android-compat job runs the whole suite with the versions pinned for Android.
 
 Vocabulary: an output (Wired, Network 1, Network 2; the radio is a mode of an output) is not an update channel (Stable, Beta, Canary).
 

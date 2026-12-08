@@ -1,18 +1,14 @@
 # Status
 
-Last update: 2026-12-06, checked against Bobine main at 39e7caad.
+Last update: 2026-12-08, checked against Bobine main at bad003ce.
 
-Bobine 6.0.0 is the latest Stable, released on 2026-11-29: three isolated outputs with the radio as a mode of each, visuals, timeline previews. It passed the test suite and an isolated test server; it was not validated in full on real hardware. See [releases/6.0.0.md](releases/6.0.0.md). main is at 7.0.0 and publishes Beta on demand and Canary on every code push; 6.0.1 was never published. Since 2026-12-06 the Canary also carries a macOS installer for Intel and a phone APK that includes x86_64, both checked by the maintainer on an Intel Mac and an x86 Chromebook; their download links join the README at the next Stable. The APT, DNF and pacman repositories and the Homebrew cask serve 6.0.0; the GitLab copies of every repository are in service.
+Bobine 7.0.0 is the latest Stable, released on 2026-12-08: faster catalog and full-text search, an interface that shows known data at once, native remote and gamepad input on desktop systems, backgrounds on every output, a macOS image for Intel and a phone APK that includes x86_64. It passed the test suite and CI on every installer, and its last Canary ran on a 32-bit Chromecast with Google TV; it was not validated in full on real hardware. See [releases/7.0.0.md](releases/7.0.0.md). The APT, DNF and pacman repositories and the Homebrew cask serve 7.0.0, the cask for both Mac architectures; the GitLab copies of every repository are in service. main stays at 7.0.0 until the next version is opened; Canary is built on every code push and Beta on demand.
 
 The work planned next is in [roadmap.md](roadmap.md).
 
-## Breaking changes waiting for 7.0.0
-
-A resumed upload that conflicts (409) answers {"detail": {"code": "offset_mismatch", "message", "offset", "size"}} instead of offset at the root. The WebSocket event command_rejected carries code and message instead of reason. Two radio windows of the same output can no longer overlap (409 schedule_overlap, configuration import refused). The default wait between two classes goes from 10 s in 6.0.0 to 0 s. /openapi.json, /docs and /redoc are gone: GET /api/reference and bobine reference describe the routes and commands of the running version. The radio state no longer carries order: queue_length, next_track and GET /api/outputs/{id}/radio/queue replace it. Answers no longer return storage paths: file_name replaces file_path.
-
 ## Open questions
 
-Windows Authenticode and macOS Developer ID signing: later. The winget pull request for 6.0.0 still waits at Microsoft.
+Windows Authenticode and macOS Developer ID signing: later. The winget pull request opened for 6.0.0 still waits at Microsoft; the 7.0.0 manifests are attached to the release.
 
 ## Not verified on real hardware
 

@@ -6,7 +6,7 @@
 | .rpm, .pkg.tar.zst | install and start on Fedora and Arch x86_64; aarch64 pacman: archive only | a real desktop |
 | .exe x64, ARM64 | silent install, /api/health, uninstall | SmartScreen, a real ARM PC |
 | .dmg Apple Silicon, Intel | mount, ad hoc signature, /api/health | Gatekeeper |
-| phone and TV APKs | ABI, 16 KB alignment, signature, start on an x86_64 emulator | ARM devices, 32-bit TV, remote |
+| phone APK (arm64, x86_64) and TV APK (ARM) | ABI, 16 KB alignment, signature, start on an x86_64 emulator | ARM devices, 32-bit TV, remote |
 
 ## Rules
 
@@ -14,4 +14,4 @@ glibc floor 2.38 (packaging/common/MIN_GLIBC): the build fails if binaries need 
 
 ## Toolchains
 
-Rust is pinned in rust-toolchain.toml. Before changing AGP, Gradle, Chaquopy, Java, Rust or Python, read the official compatibility matrices, update checksums and URLs together, keep AGP and Chaquopy within Chaquopy's published range, and keep the Android profile (Pydantic 1) apart from desktop constraints. Open dependency advisories and the older Android profile are reviewed before every Stable.
+Rust is pinned in rust-toolchain.toml. Before changing AGP, Gradle, Chaquopy, Java, Rust or Python, read the official compatibility matrices, update checksums and URLs together, keep AGP and Chaquopy within Chaquopy's published range, and keep the versions pinned for Android apart from desktop constraints. Open dependency advisories and the older Android profile are reviewed before every Stable.

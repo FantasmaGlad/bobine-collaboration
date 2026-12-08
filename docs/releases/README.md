@@ -4,4 +4,5 @@ One page per published Stable release: the title as published, the UTC date, the
 
 | Release | Date |
 | :--- | :--- |
+| [7.0.0](7.0.0.md) | 2026-12-08 |
 | [6.0.0](6.0.0.md) | 2026-11-29 |
