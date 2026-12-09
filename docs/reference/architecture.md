@@ -16,6 +16,7 @@ The rules are in [COLLABORATION.md](../../COLLABORATION.md), under Code hygiene 
 | inputs/, network/, host/, paths/, process/ | input table, network and mDNS, host detection, data paths, subprocesses |
 | hardware/, devices/, storage/, desktop/ | system domains, drivers per platform behind a registry |
 | events/, imports/, media/, settings/ | activity log and WebSocket manager, import jobs and archives, probes, images and renditions, stored settings |
+| notifications/ | catalog of the events that notify, feed read by the tray and by the Android service, disk space and output watches |
 | config_apply/, reference/ | JSON appliers per domain, export of the command and API reference |
 | models/, database/ | SQLAlchemy models by domain, engine, sessions, idempotent migrations, foreign keys |
 | utils/ | helpers without a domain of their own; never a new catch-all |
