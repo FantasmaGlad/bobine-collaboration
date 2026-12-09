@@ -12,7 +12,8 @@
   <a href="docs/status.md">Status</a>,
   <a href="docs/roadmap.md">Roadmap</a>,
   <a href="docs/decisions.md">Decisions</a>,
-  <a href="COLLABORATION.md">Rules</a>
+  <a href="COLLABORATION.md">Rules</a>,
+  <a href="docs/fr/">Français</a>
 </p>
 
 <p align="center">
@@ -41,7 +42,11 @@ Read [docs/overview.md](docs/overview.md), then [docs/status.md](docs/status.md)
 
 ## Working together
 
-Ask, propose or report through an issue. Change a document through a pull request, one subject each. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Ask, propose or report through an issue. Change a document through a pull request, one subject each. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md).
+
+## License
+
+MIT: [LICENSE](LICENSE). Report a vulnerability as described in [SECURITY.md](SECURITY.md).
 
 ## Related websites
 
@@ -62,7 +67,3 @@ Ask, propose or report through an issue. Change a document through a pull reques
 | <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="homebrew-bobine"> [homebrew-bobine](https://github.com/FantasmaGlad/homebrew-bobine) | macOS Homebrew tap |
 | <img src="docs/icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-security"> [bobine-security](https://github.com/FantasmaGlad/bobine-security) | security contact page |
 | <img src="docs/icons/bobine-collaboration.png" width="20" height="20" valign="middle" alt="bobine-collaboration"> [bobine-collaboration](https://github.com/FantasmaGlad/bobine-collaboration) | project documentation |
-
-## License
-
-MIT: [LICENSE](LICENSE). Report a vulnerability as described in [SECURITY.md](SECURITY.md).
