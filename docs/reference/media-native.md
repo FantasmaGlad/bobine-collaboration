@@ -1,6 +1,6 @@
 # Native media component
 
-The Rust crate media/ builds bobine-media, a read-only inspector run as a child process of the backend. It speaks JSON-RPC 2.0 on standard input and output, one object per UTF-8 line: no network port, no shell, no audio decoding, no write. It is on by default (setting media_native, overridden by BOBINE_MEDIA_NATIVE=1 or 0); ffprobe and ffmpeg remain the fallback for anything outside its subset.
+The Rust crate native/media/ builds bobine-media, a read-only inspector run as a child process of the backend. It speaks JSON-RPC 2.0 on standard input and output, one object per UTF-8 line: no network port, no shell, no audio decoding, no write. It is on by default (setting media_native, overridden by BOBINE_MEDIA_NATIVE=1 or 0); ffprobe and ffmpeg remain the fallback for anything outside its subset.
 
 ## Strict subset
 
@@ -24,8 +24,8 @@ Covers: raw embedded bytes, straight 8-bit JPEG without Adobe or CMYK, or 8-bit 
 
 | Method | Parameters | Reply |
 | :--- | :--- | :--- |
-| hello | | protocol_version 1, profiles, formats, video_formats, capabilities, limits |
-| probe_audio | path, profile | status, format, metadata (nine fixed keys including duration_seconds) |
+| hello | | protocol_version 1, binary_version, profiles, formats, video_formats, capabilities, limits |
+| probe_audio | path, profile | status, profile, format, metadata (nine fixed keys including duration_seconds) |
 | extract_cover | path, profile | cover null (absence proven) or {mime, bytes, data_base64} |
 | probe_video | path | status, format, probe; asked only when hello advertises it |
 
