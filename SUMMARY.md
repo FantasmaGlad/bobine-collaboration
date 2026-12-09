@@ -1,6 +1,7 @@
 # Summary
 
 [Introduction](README.md)
+[Français](docs/fr/README.md)
 
 # Project
 
@@ -31,4 +32,5 @@
 
 - [Collaboration rules](COLLABORATION.md)
 - [Contributing](CONTRIBUTING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
 - [Security](SECURITY.md)
