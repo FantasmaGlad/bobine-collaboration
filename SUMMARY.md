@@ -9,9 +9,9 @@
 - [Status](docs/status.md)
 - [Performance](docs/performance.md)
 - [Roadmap](docs/roadmap.md)
-- [Releases](docs/releases/README.md)
-  - [7.0.0](docs/releases/7.0.0.md)
 - [Repositories](docs/repositories.md)
+
+# Releases
 
 # Reference
 
