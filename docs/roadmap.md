@@ -10,5 +10,4 @@ Work planned, in order. A finished item leaves this page.
 | 4 | Field reports: video conversion on Android TV, USB drives on Android TV, sound and picture offset on a TV built into the television |
 | 5 | Channels: winget (pull request microsoft/winget-pkgs#472096, under review), AUR, a study of Termux and Crostini |
 | 6 | Signed installers: Windows Authenticode and macOS Developer ID |
-| 7 | Validation on real hardware of the items under Test coverage in [status.md](status.md) |
-| 8 | Interface and experience redesign: icons, logo, screens |
+| 7 | Interface and experience redesign: icons, logo, screens |

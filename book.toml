@@ -1,6 +1,6 @@
 [book]
 title = "Bobine project documentation"
-description = "Status, measured performance, roadmap, decisions, release notes and technical reference of Bobine, offline-first video playout and club radio for gyms."
+description = "Status, measured performance, roadmap, release notes and technical reference of Bobine, offline-first video playout and club radio for gyms."
 language = "en"
 src = "."
 

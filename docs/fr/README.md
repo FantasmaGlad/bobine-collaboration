@@ -11,7 +11,6 @@
 <p align="center">
   <a href="../status.md">État</a>,
   <a href="../roadmap.md">Feuille de route</a>,
-  <a href="../decisions.md">Décisions</a>,
   <a href="../../COLLABORATION.md">Règles</a>,
   <a href="../../">English</a>
 </p>
@@ -27,18 +26,6 @@
 ## Par où commencer
 
 Lire [docs/overview.md](../overview.md), puis [docs/status.md](../status.md) et [docs/roadmap.md](../roadmap.md). [COLLABORATION.md](../../COLLABORATION.md) contient les règles que suit chaque changement, dans chaque dépôt. Les documents sont rédigés en anglais.
-
-## Contenu
-
-| Chemin | Contenu |
-| :--- | :--- |
-| [docs/overview.md](../overview.md) | ce qu'est Bobine, comment il est construit, les comportements qui ne doivent pas casser |
-| [docs/repositories.md](../repositories.md) | chaque dépôt, ce qu'il contient, comment il est protégé |
-| [docs/status.md](../status.md) | état actuel et couverture de tests |
-| [docs/roadmap.md](../roadmap.md) | travail prévu, dans l'ordre |
-| [docs/decisions.md](../decisions.md) | décisions en vigueur, par sujet |
-| [docs/releases/](../releases/) | une page par version Stable publiée |
-| [docs/reference/](../reference/) | faits techniques durables, un fichier par sujet |
 
 ## Travailler ensemble
 

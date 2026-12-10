@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Writes robots.txt, sitemap.xml, llms.txt and llms-full.txt for the built book.
 
-usage: seo.py OUTPUT_DIR
+usage: seo.py OUTPUT_DIR SOURCE_DIR GENERATED_DATES_JSON
 """
 from __future__ import annotations
 
+import json
 import posixpath
 import re
 import subprocess
@@ -148,16 +149,16 @@ def full_history() -> None:
         raise SiteError("the dates of the pages need the full git history")
 
 
-def collect(out: Path) -> tuple[dict[str, str], list[Page], dict[str, str]]:
+def collect(out: Path, source: Path) -> tuple[dict[str, str], list[Page], dict[str, str]]:
     book = tomllib.loads(Path("book.toml").read_text(encoding="utf-8"))["book"]
-    pages = chapters(Path("SUMMARY.md").read_text(encoding="utf-8"))
+    pages = chapters((source / "SUMMARY.md").read_text(encoding="utf-8"))
     known = {page.path for page in pages}
     texts: dict[str, str] = {}
     files: set[str] = set()
     for page in pages:
         if not (out / output_path(page.path)).is_file():
             raise SiteError(f"{page.path}: not built")
-        texts[page.path], found = rewrite(Path(page.path).read_text(encoding="utf-8"), page.path, known)
+        texts[page.path], found = rewrite((source / page.path).read_text(encoding="utf-8"), page.path, known)
         files |= found
     missing = sorted(file for file in files if not (out / file).exists())
     if missing:
@@ -166,15 +167,16 @@ def collect(out: Path) -> tuple[dict[str, str], list[Page], dict[str, str]]:
 
 
 def main(arguments: list[str]) -> int:
-    if len(arguments) != 1:
+    if len(arguments) != 3:
         print(__doc__.strip().splitlines()[-1], file=sys.stderr)
         return 2
     out = Path(arguments[0])
     try:
         full_history()
-        book, pages, texts = collect(out)
-        dates = {page.path: last_change(page.path) for page in pages}
-    except (OSError, KeyError, tomllib.TOMLDecodeError, subprocess.SubprocessError, SiteError) as error:
+        generated = json.loads(Path(arguments[2]).read_text(encoding="utf-8"))
+        book, pages, texts = collect(out, Path(arguments[1]))
+        dates = {page.path: generated.get(page.path) or last_change(page.path) for page in pages}
+    except (OSError, KeyError, ValueError, subprocess.SubprocessError, SiteError) as error:
         print(f"ERROR: {error}", file=sys.stderr)
         return 1
     (out / "robots.txt").write_text(robots(), encoding="utf-8")
