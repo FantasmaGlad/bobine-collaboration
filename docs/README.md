@@ -9,7 +9,6 @@ One fact lives in one file. Before you add a fact, find the file that owns it; t
 | [status.md](status.md) | state today and test coverage |
 | [performance.md](performance.md) | latest Stable against latest Canary, measured |
 | [roadmap.md](roadmap.md) | work planned, in order |
-| [decisions.md](decisions.md) | decisions in force, by subject |
 | [releases/](releases/) | one page per published Stable: notes, pull requests, checks |
 | [reference/](reference/) | lasting technical facts, one file per subject |
 

@@ -4,7 +4,7 @@ Anyone may read this repository. A change starts with an issue and lands through
 
 One subject per pull request, on a branch named docs/short-topic.
 
-Commit messages read docs(scope): what changed. The scope is the file or folder: status, roadmap, decisions, releases, reference.
+Commit messages read docs(scope): what changed. The scope is the file or folder: status, roadmap, releases, reference.
 
 Write plain English in short sentences and short sections, with no bold in running text and no decoration.
 
@@ -12,7 +12,7 @@ One fact lives in one file; the others link to it. The [documentation map](docs/
 
 A new page gets its line in SUMMARY.md at the root, or the site build fails. Link to a folder, not to its README.md.
 
-A decision gets one line in [docs/decisions.md](docs/decisions.md): the rule and what was set aside. The discussion stays in its issue.
+A decision is recorded in its issue: the rule and what was set aside.
 
 Never add a secret, password, token, local path or personal data. See [SECURITY.md](SECURITY.md).
 
