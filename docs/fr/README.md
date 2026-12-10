@@ -50,20 +50,8 @@ MIT : [LICENSE](../../LICENSE). Signaler une vulnérabilité comme décrit dans 
 
 ## Sites liés
 
-| Site | Contenu |
-| :--- | :--- |
-| <img src="../icons/bobine.png" width="20" height="20" valign="middle" alt=""> [bobine.fit](https://bobine.fit/fr) | site |
-| <img src="../icons/bobine-collaboration.png" width="20" height="20" valign="middle" alt=""> [docs.bobine.fit](https://docs.bobine.fit) | documentation |
-| <img src="../icons/bobine.png" width="20" height="20" valign="middle" alt=""> [packages.bobine.fit](https://packages.bobine.fit/fr/) | paquets Linux |
-| <img src="../icons/bobine.png" width="20" height="20" valign="middle" alt=""> [security.bobine.fit](https://security.bobine.fit) | contact de sécurité |
+[bobine.fit](https://bobine.fit/fr), [docs.bobine.fit](https://docs.bobine.fit), [packages.bobine.fit](https://packages.bobine.fit/fr/), [security.bobine.fit](https://security.bobine.fit/fr/)
 
 ## Dépôts liés
 
-| Dépôt | Contenu |
-| :--- | :--- |
-| <img src="../icons/bobine.png" width="20" height="20" valign="middle" alt="Bobine"> [Bobine](https://github.com/FantasmaGlad/Bobine) | application |
-| <img src="../icons/bobine.png" width="20" height="20" valign="middle" alt="BobineWeb"> [BobineWeb](https://github.com/FantasmaGlad/BobineWeb) | site |
-| <img src="../icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-packages"> [bobine-packages](https://github.com/FantasmaGlad/bobine-packages) | dépôts de paquets Linux |
-| <img src="../icons/bobine.png" width="20" height="20" valign="middle" alt="homebrew-bobine"> [homebrew-bobine](https://github.com/FantasmaGlad/homebrew-bobine) | tap Homebrew pour macOS |
-| <img src="../icons/bobine.png" width="20" height="20" valign="middle" alt="bobine-security"> [bobine-security](https://github.com/FantasmaGlad/bobine-security) | page du contact de sécurité |
-| <img src="../icons/bobine-collaboration.png" width="20" height="20" valign="middle" alt="bobine-collaboration"> [bobine-collaboration](https://github.com/FantasmaGlad/bobine-collaboration) | documentation du projet |
+[Bobine](https://github.com/FantasmaGlad/Bobine), [BobineWeb](https://github.com/FantasmaGlad/BobineWeb), [bobine-packages](https://github.com/FantasmaGlad/bobine-packages), [homebrew-bobine](https://github.com/FantasmaGlad/homebrew-bobine), [bobine-security](https://github.com/FantasmaGlad/bobine-security), [bobine-collaboration](https://github.com/FantasmaGlad/bobine-collaboration)
