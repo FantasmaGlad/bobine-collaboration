@@ -27,17 +27,6 @@
 
 Lire [docs/overview.md](../overview.md), puis [docs/status.md](../status.md) et [docs/roadmap.md](../roadmap.md). [COLLABORATION.md](../../COLLABORATION.md) contient les règles que suit chaque changement, dans chaque dépôt. Les documents sont rédigés en anglais.
 
-## Contenu
-
-| Chemin | Contenu |
-| :--- | :--- |
-| [docs/overview.md](../overview.md) | ce qu'est Bobine, comment il est construit, les comportements qui ne doivent pas casser |
-| [docs/repositories.md](../repositories.md) | chaque dépôt, ce qu'il contient, comment il est protégé |
-| [docs/status.md](../status.md) | état actuel et couverture de tests |
-| [docs/roadmap.md](../roadmap.md) | travail prévu, dans l'ordre |
-| [docs/releases/](../releases/) | une page par version Stable publiée |
-| [docs/reference/](../reference/) | faits techniques durables, un fichier par sujet |
-
 ## Travailler ensemble
 
 Poser une question, proposer ou signaler par un ticket. Modifier un document par une demande de fusion, un sujet à la fois. Voir [CONTRIBUTING.md](../../CONTRIBUTING.md) et le [code de conduite](../../CODE_OF_CONDUCT.md).

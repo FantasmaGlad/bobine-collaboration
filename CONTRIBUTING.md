@@ -8,7 +8,7 @@ Commit messages read docs(scope): what changed. The scope is the file or folder:
 
 Write plain English in short sentences and short sections, with no bold in running text and no decoration.
 
-One fact lives in one file; the others link to it. The [documentation map](docs/) says which file holds what.
+One fact lives in one file; the others link to it.
 
 A new page gets its line in SUMMARY.md at the root, or the site build fails. Link to a folder, not to its README.md.
 

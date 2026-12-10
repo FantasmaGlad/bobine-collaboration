@@ -27,17 +27,6 @@
 
 Read [docs/overview.md](docs/overview.md), then [docs/status.md](docs/status.md) and [docs/roadmap.md](docs/roadmap.md). [COLLABORATION.md](COLLABORATION.md) holds the rules every change follows, in every repository.
 
-## Contents
-
-| Path | Content |
-| :--- | :--- |
-| [docs/overview.md](docs/overview.md) | what Bobine is, how it is built, the behaviors that must not break |
-| [docs/repositories.md](docs/repositories.md) | every repository, what it holds, how it is protected |
-| [docs/status.md](docs/status.md) | current state and test coverage |
-| [docs/roadmap.md](docs/roadmap.md) | work planned, in order |
-| [docs/releases/](docs/releases/) | one page per published Stable release |
-| [docs/reference/](docs/reference/) | lasting technical facts, one file per subject |
-
 ## Working together
 
 Ask, propose or report through an issue. Change a document through a pull request, one subject each. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md).
