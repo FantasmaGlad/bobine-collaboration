@@ -4,10 +4,11 @@ on:
   pull_request:
   push:
     branches: [main]
+  schedule:
+    - cron: "29 4 * * 2"
   workflow_dispatch:
 
-permissions:
-  contents: read
+permissions: {}
 
 concurrency:
   group: docs-${{ github.ref }}
@@ -18,10 +19,42 @@ defaults:
     shell: bash
 
 jobs:
+  scope:
+    name: scope
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      code: ${{ steps.scope.outputs.code }}
+      workflows: ${{ steps.scope.outputs.workflows }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: scope
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          if [ "${GITHUB_EVENT_NAME}" != "pull_request" ]; then
+            printf 'code=true\nworkflows=true\n' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          changed=$(git diff --name-only "$BASE" HEAD)
+          code=false
+          workflows=false
+          if grep -qE '^(\.github|site)/' <<< "$changed"; then code=true; fi
+          if grep -q '^\.github/' <<< "$changed"; then workflows=true; fi
+          printf 'code=%s\nworkflows=%s\n' "$code" "$workflows" >> "$GITHUB_OUTPUT"
+
   build:
     name: build
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    permissions:
+      contents: read
     env:
       MDBOOK_VERSION: "0.5.4"
       MDBOOK_SHA256: 3f28de05dafca9d0f2eab99c662116b0e37b89b1d96a08f8f430b9eeae958cd7
@@ -57,15 +90,97 @@ jobs:
         with:
           path: ${{ runner.temp }}/site
 
-  deploy:
-    name: deploy
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: build
+  workflow-checks:
+    name: Workflow checks (actionlint, zizmor)
+    needs: [scope]
+    if: needs.scope.outputs.workflows == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
-      pages: write
-      id-token: write
+      contents: read
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install actionlint and zizmor
+        run: pip install --quiet --require-hashes -r .github/pip/workflow-checks.txt
+      - name: actionlint
+        run: actionlint
+      - name: zizmor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: zizmor --persona auditor --format plain .
+
+  codeql:
+    name: CodeQL (${{ matrix.language }})
+    needs: [scope]
+    if: needs.scope.outputs.code == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      security-events: write # upload the CodeQL results
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [actions, python]
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: none
+          queries: security-and-quality
+      - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        with:
+          category: /language:${{ matrix.language }}
+
+  ci-ok:
+    name: ci-ok
+    if: always()
+    needs: [scope, build, workflow-checks, codeql]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Every applicable check is green
+        env:
+          SCOPE: ${{ needs.scope.result }}
+          BUILD: ${{ needs.build.result }}
+          WORKFLOWS: ${{ needs.workflow-checks.result }}
+          CODEQL: ${{ needs.codeql.result }}
+          CODE_SCOPE: ${{ needs.scope.outputs.code }}
+          WORKFLOWS_SCOPE: ${{ needs.scope.outputs.workflows }}
+        run: |
+          set -eu
+          fail=0
+          check() {
+            if [ "$2" = success ] || { [ "$2" = skipped ] && [ "$3" = false ]; }; then
+              echo "$1: $2"
+            else
+              echo "::error::$1: $2"
+              fail=1
+            fi
+          }
+          check scope "$SCOPE" true
+          check build "$BUILD" true
+          check workflow-checks "$WORKFLOWS" "$WORKFLOWS_SCOPE"
+          check codeql "$CODEQL" "$CODE_SCOPE"
+          exit "$fail"
+
+  deploy:
+    name: deploy
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    needs: [build, ci-ok]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write # publish the site with actions/deploy-pages
+      id-token: write # OIDC token required by actions/deploy-pages
     environment:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
@@ -79,8 +194,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
-      deployments: write
-      actions: write
+      deployments: write # delete the previous deployments
+      actions: write # delete the site artifact of this run
     steps:
       - name: Keep only the active deployment and drop the site artifact
         env:
