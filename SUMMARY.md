@@ -6,6 +6,7 @@
 # Project
 
 - [Overview](docs/overview.md)
+- [Quick start](docs/quick-start.md)
 - [Status](docs/status.md)
 - [Performance](docs/performance.md)
 - [Roadmap](docs/roadmap.md)
