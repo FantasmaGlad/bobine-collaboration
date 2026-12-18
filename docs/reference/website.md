@@ -9,11 +9,11 @@ bobine.fit is a static site, Vite, React and TypeScript rendered to dist/ at bui
 | routing | src/routing/ | routes, metadata, links, not found page |
 | frame | src/chrome/ | header and footer with the GitHub and GitLab marks |
 | home | src/features/home/ | release data, download counts, platform table, terminal install |
-| reference | src/features/reference/ | command and API reference from JSON copied from Bobine |
+| reference | src/features/reference/ | command and API reference read from Bobine at the latest Stable tag |
 | legal | src/features/legal/ | legal notice and privacy |
 | static build | scripts/build/ | release lookup, prerender, sitemap, robots, manifest |
 
-CI checks: a policy script (root entries, secrets, emoji, pushed commits), ShellCheck, tsc, biome, node tests, contrast pairs, asset registry, parity of the reference with Bobine, the build and its downloads.json. After deployment, a smoke test checks the served site, install.ps1 included. The site rebuilds every day to pick up the download count.
+CI checks, gathered by the required check ci-ok: a policy script (root entries, secrets, emoji, pushed commits), ShellCheck, tsc, biome, node tests, contrast pairs, asset registry, the build and its downloads.json, the production dependency audit, dependency review, actionlint, zizmor and CodeQL. After deployment, a smoke test checks the served site, install.ps1 included, and requires its security headers, an enforced Content-Security-Policy among them. The site rebuilds every day to pick up the download count.
 
 ## packages.bobine.fit portal
 
