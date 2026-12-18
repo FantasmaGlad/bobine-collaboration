@@ -13,7 +13,7 @@ Bobine is offline-first video playout, member kiosk, coach console and club radi
 | Android | a Kotlin shell around a WebView, with the backend embedded through Chaquopy |
 | media tools | ffmpeg and ffprobe, bundled per platform |
 
-Every route has its bobine command, or a recorded reason why not. A running instance serves the reference of its own version at GET /api/reference, printed by bobine reference. Bounds and shared lists live in api/contract.py; errors read {code, message} with 404, 409 and 422; lists take limit and offset and return X-Total-Count. A route or command change regenerates the reference in docs/reference of the Bobine repository, copied to the website.
+Every route has its bobine command, or a recorded reason why not. A running instance serves the reference of its own version at GET /api/reference, printed by bobine reference. Bounds and shared lists live in api/contract.py; errors read {code, message} with 404, 409 and 422; lists take limit and offset and return X-Total-Count. A route or command change regenerates the reference in docs/reference of the Bobine repository; bobine.fit reads it at the latest Stable tag when it builds.
 
 ## Outputs and screens
 
