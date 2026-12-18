@@ -27,7 +27,7 @@ The targets are an acknowledgment within 7 days and disclosure with the fix with
 
 ## Scope
 
-The latest Stable release and the canary channel of Bobine (desktop, Android, Android TV, installers, the bobine command), the package repositories at packages.bobine.fit, the websites bobine.fit and security.bobine.fit, the Homebrew tap, the signing chain, and the workflows of every repository with their secrets.
+The latest Stable release and the canary channel of Bobine (desktop, Android, Android TV, installers, the bobine command), the package repositories at packages.bobine.fit, the websites bobine.fit, docs.bobine.fit and security.bobine.fit, the Homebrew tap, the signing chain, and the workflows of every repository with their secrets.
 
 Bobine trusts the local network and has no user accounts. Reaching its API from outside the private networks, getting local screen rights through a proxy, or a cross-origin write or WebSocket are in scope.
 
