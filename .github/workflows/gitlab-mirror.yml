@@ -1,0 +1,56 @@
+name: GitLab mirror
+
+on:
+  workflow_call:
+    inputs:
+      pages-snapshot:
+        description: Copy the current tree of gh-pages as one commit, for a history larger than the GitLab project limit
+        type: boolean
+        default: false
+    secrets:
+      GITLAB_TOKEN:
+        required: false
+
+permissions: {}
+
+jobs:
+  gitlab:
+    name: Copy to GitLab
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions: {}
+    environment:
+      name: gitlab-mirror
+      deployment: false
+    steps:
+      - name: Copy branches and tags
+        env:
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: credential.https://gitlab.com.helper
+          GIT_CONFIG_VALUE_0: '!f() { echo username=oauth2; echo "password=${GITLAB_TOKEN}"; }; f'
+          REPOSITORY: ${{ github.event.repository.name }}
+          PAGES_SNAPSHOT: ${{ inputs.pages-snapshot }}
+        run: |
+          set -euo pipefail
+          source="https://github.com/${GITHUB_REPOSITORY}.git"
+          git init --bare --quiet repository.git
+          if [ "$PAGES_SNAPSHOT" = true ]; then
+            git -C repository.git fetch --quiet "$source" \
+              '+refs/heads/*:refs/heads/*' '^refs/heads/gh-pages' '+refs/tags/*:refs/tags/*'
+            git init --bare --quiet pages.git
+            git -C pages.git fetch --quiet --depth 1 "$source" refs/heads/gh-pages
+            pages=$(git -C pages.git rev-parse FETCH_HEAD)
+            date=$(git -C pages.git log -1 --format=%cI "$pages")
+            bot="41898282+github-actions[bot]@users.noreply.github.com"
+            snapshot=$(GIT_AUTHOR_NAME="github-actions[bot]" GIT_AUTHOR_EMAIL="$bot" \
+              GIT_COMMITTER_NAME="github-actions[bot]" GIT_COMMITTER_EMAIL="$bot" \
+              GIT_AUTHOR_DATE="$date" GIT_COMMITTER_DATE="$date" \
+              git -C pages.git commit-tree "$pages^{tree}" -m "chore(pages): copy the gh-pages tree of $pages")
+            git -C pages.git update-ref refs/heads/gh-pages "$snapshot"
+            git -C repository.git fetch --quiet ../pages.git '+refs/heads/gh-pages:refs/heads/gh-pages'
+          else
+            git -C repository.git fetch --quiet "$source" '+refs/heads/*:refs/heads/*' '+refs/tags/*:refs/tags/*'
+          fi
+          git -C repository.git push --prune "https://gitlab.com/FantasmaGlad/${REPOSITORY}.git" \
+            '+refs/heads/*:refs/heads/*' '+refs/tags/*:refs/tags/*'

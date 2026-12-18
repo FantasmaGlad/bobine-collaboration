@@ -1,5 +1,6 @@
-name: mirror
+name: Mirror
 
+# Refs moved with the workflow token start no workflow: the schedule catches them.
 on:
   push:
   delete:
@@ -15,23 +16,8 @@ concurrency:
 
 jobs:
   gitlab:
-    name: copy to GitLab
     if: github.repository_owner == 'FantasmaGlad' && github.actor != 'dependabot[bot]'
-    runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    uses: ./.github/workflows/gitlab-mirror.yml # zizmor: ignore[self-repository] actionlint 1.7.12 rejects uses: $/ (rhysd/actionlint#711)
     permissions: {}
-    environment:
-      name: gitlab-mirror
-      deployment: false
-    steps:
-      - name: Copy branches and tags
-        env:
-          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
-          GIT_CONFIG_COUNT: "1"
-          GIT_CONFIG_KEY_0: credential.https://gitlab.com.helper
-          GIT_CONFIG_VALUE_0: '!f() { echo username=oauth2; echo "password=${GITLAB_TOKEN}"; }; f'
-          REPO_NAME: ${{ github.event.repository.name }}
-        run: |
-          git clone --bare --quiet "https://github.com/${GITHUB_REPOSITORY}.git" repo.git
-          git -C repo.git push --prune "https://gitlab.com/FantasmaGlad/${REPO_NAME}.git" \
-            '+refs/heads/*:refs/heads/*' '+refs/tags/*:refs/tags/*'
+    secrets:
+      GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
