@@ -14,7 +14,7 @@ One working branch at a time, named type/short-topic. Everything goes through a 
 
 Commits, pull request titles and branches follow Conventional Commits, lowercase, with a scope, in the imperative, in plain ASCII: fix(playback): resync after a missed tick. Types: feat, fix, refactor, perf, test, docs, build, ci, chore, revert. The body says the root cause fixed, the mechanism added and the checks run. One commit is one coherent change: a refactor and a behavior change never share a pull request.
 
-After a merge, the branch is deleted on the server and locally, and the local main is brought up to date. A repository keeps only main, plus gh-pages where Pages serves files and the open Dependabot branches.
+After a merge, the branch is deleted on the server and locally, and the local main is brought up to date. A repository keeps only main, plus gh-pages where Pages serves files, compteurs in bobine-packages, and the open Dependabot branches.
 
 ## Versions
 
@@ -24,7 +24,7 @@ A release, a publication on a channel, a security advisory, a new dependency and
 
 ## Pull requests
 
-A pull request is merged only when every check of the repository passes on it. Never disable, skip, relax or retry a test, a lint rule or a threshold to get a pull request through. A failing test is resolved at its cause, in the tested code or the environment, never in the test: no changed expectation, wider tolerance, longer delay, added retry, skip, expected failure, or mock of the failing part. A test that fails now and then is a bug (race, clock, order, shared state): reproduce it, find the cause, fix it. A skip exists only for an environment (system, missing binary), with its reason, and every test runs on at least one CI runner.
+A pull request is merged only when the required check ci-ok, which gathers every check of the repository that applies, passes on it. Never disable, skip, relax or retry a test, a lint rule or a threshold to get a pull request through. A failing test is resolved at its cause, in the tested code or the environment, never in the test: no changed expectation, wider tolerance, longer delay, added retry, skip, expected failure, or mock of the failing part. A test that fails now and then is a bug (race, clock, order, shared state): reproduce it, find the cause, fix it. A skip exists only for an environment (system, missing binary), with its reason, and every test runs on at least one CI runner.
 
 Every fixed bug gets a regression test that failed before the fix. A move of code passes the full suite, and a split is proven by comparing old and new behavior. A validation that needs hardware nobody has is declared not done, never passed.
 
@@ -66,6 +66,6 @@ Report a vulnerability privately, as described in [SECURITY.md](SECURITY.md), ne
 
 ## Public repositories
 
-Everything versioned is readable by everyone, history included: never a secret, a personal address, a local IP or an operations detail. Licenses: Bobine is AGPL-3.0; BobineWeb, bobine-packages and homebrew-bobine are published for reading only; this repository is MIT.
+Everything versioned is readable by everyone, history included: never a secret, a personal address, a local IP or an operations detail. Licenses: Bobine is AGPL-3.0; BobineWeb, bobine-packages, homebrew-bobine and bobine-security are published for reading only; this repository is MIT.
 
 Public documentation stays minimal: a short README, and docs/ limited to release notes, generated reference, security and community files. Every repository has a public backup copy at gitlab.com/FantasmaGlad, pushed from GitHub Actions, named on one discreet line at the top of its README.
