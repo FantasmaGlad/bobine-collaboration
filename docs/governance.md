@@ -1,6 +1,6 @@
 # Governance
 
-Bobine has one decision maker: the license holder, FantasmaGlad on GitHub. This page states how a decision is made, how a change is accepted, who holds each role, and how access to the project survives that person. It applies to the six repositories listed in [repositories.md](repositories.md).
+Bobine has one decision maker: the license holder, FantasmaGlad on GitHub. This page states how a decision is made, how a change is accepted, and who holds each role. It applies to the six repositories listed in [repositories.md](repositories.md).
 
 ## Model
 
@@ -31,10 +31,6 @@ A Stable release of Bobine is published from an annotated tag VX.Y.Z signed with
 | administrator | settings of the six repositories and their GitLab copies, the bobine.fit domain and its DNS, the signing keys | license holder |
 
 The GitHub account FantasmaGlad is the only account with write or administration access to the six repositories. CI jobs reach the package signing key and the Android signing key only through the package-signing and android-signing environments, which accept main and V tags only. Dependabot opens pull requests for dependency updates; they follow the same check as any other pull request.
-
-## Continuity
-
-A designated executor, not named in public, holds under seal a written procedure to take over the GitHub and GitLab repositories, the domain and its DNS, and the signing keys if the license holder can no longer act.
 
 ## Bus factor
 
