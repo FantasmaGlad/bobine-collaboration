@@ -4,11 +4,18 @@ Work planned, in order. A finished item leaves this page.
 
 | Order | Work |
 | :--- | :--- |
-| 1 | Interface and experience redesign: icons, logo, screens |
-| 2 | Faster pages: the screens that still refresh on a timer refresh on a server push or when the tab becomes visible; links prefetch on hover |
-| 3 | Field reports: video conversion on Android TV, USB drives on Android TV, sound and picture offset on a TV built into the television |
-| 4 | Channels: winget (pull request microsoft/winget-pkgs#472096, under review), AUR, a study of Termux and Crostini |
-| 5 | Signed installers: Windows Authenticode and macOS Developer ID |
+| 1 | Foundation of 8.0.0: Rust server and its storage, native player on Android TV, interface shell, versioned API and the bobine command |
+| 2 | Library and imports: format registry, imports from a watched folder, WebDAV, a USB drive and a phone, lossless container change and verified conversion, thumbnails, loudness |
+| 3 | Outputs and broadcast: network outputs created on demand, the Wired display, one screen page with its modes, waiting screens and widgets |
+| 4 | Schedule: a typical week with its exceptions, resumed after a power cut |
+| 5 | Live control: output cards with a live preview, quick announcement, remote control keys, chapters, phone control through a QR code |
+| 6 | Statistics: bounded event log, aggregates, charts, exports, alerts |
+| 7 | Network control: DNS-SD discovery, signed webhooks, stable machine names, list of the machines, copy of a configuration |
+| 8 | System: devices, audio and Bluetooth, signed updates, backups, logs, first start setup, permissions |
+| 9 | Platforms: Android TV and phone shells, desktop window and tray, Raspberry Pi, webOS, Tizen, Fire TV |
+| 10 | Release: identity and icons, installers, package channels, supply chain, public documentation, full benchmark on hardware |
+
+Each step is measured on an Android TV before the next one starts. The winget pull request microsoft/winget-pkgs#472096 carries the label Needs-Author-Feedback; it is completed with 8.0.0.
 
 ## One-year horizon
 
