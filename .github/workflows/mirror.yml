@@ -2,6 +2,8 @@ name: Mirror
 
 on:
   push:
+    branches:
+      - main
   delete:
   schedule:
     - cron: "17 */6 * * *"
@@ -15,7 +17,7 @@ concurrency:
 
 jobs:
   gitlab:
-    if: github.repository_owner == 'FantasmaGlad' && github.actor != 'dependabot[bot]'
+    if: github.repository_owner == 'FantasmaGlad' && github.actor != 'dependabot[bot]' && github.ref == 'refs/heads/main'
     uses: ./.github/workflows/gitlab-mirror.yml # zizmor: ignore[self-repository] actionlint 1.7.12 rejects uses: $/ (rhysd/actionlint#711)
     permissions: {}
     secrets:
