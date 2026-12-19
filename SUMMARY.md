@@ -11,6 +11,7 @@
 - [Performance](docs/performance.md)
 - [Roadmap](docs/roadmap.md)
 - [Repositories](docs/repositories.md)
+- [Governance](docs/governance.md)
 
 # Releases
 
