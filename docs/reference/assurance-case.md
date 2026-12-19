@@ -42,7 +42,7 @@ The rows cover the weaknesses of the [CWE Top 25](https://cwe.mitre.org/top25/) 
 | :--- | :--- | :--- |
 | CWE-79 | React escapes rendered text; dangerouslySetInnerHTML and innerHTML only with constants; Content-Security-Policy on every response | policy/test_code_policy.py, api/test_security_headers.py |
 | CWE-352 | writes and WebSockets from a page of another origin are refused; untrusted host names are refused | api/test_origin_guard.py |
-| CWE-78, CWE-77 | processes take argument lists, never a shell | policy/test_code_policy.py refuses shell=True, os.system and a command passed to a shell |
+| CWE-78, CWE-77 | processes take argument lists; where an interpreter runs, Bobine writes its script: on Linux, pkexec runs a constant sh script that receives the command as positional arguments; on macOS, osascript runs do shell script on the command quoted by shlex.join; on Windows, PowerShell and cmd.exe run constant queries or a script file filled with paths Bobine computes | policy/test_code_policy.py refuses shell=True, os.system, os.popen and an sh, bash or cmd call with -c or /c, except the pkexec script of linux_desktop.py |
 | CWE-89 | queries through SQLAlchemy with bound parameters; SQL built from strings refused, except schema identifiers | policy/test_code_policy.py |
 | CWE-306, CWE-287, CWE-288 | no account by design; access is bounded by network position, and every request path passes the same guards | network/test_network_guard.py, api/test_origin_guard.py |
 | CWE-284, CWE-862, CWE-863 | local screen rights only for a direct request without relay headers | network/test_network_guard.py |
@@ -52,7 +52,7 @@ The rows cover the weaknesses of the [CWE Top 25](https://cwe.mitre.org/top25/) 
 | CWE-20 | bounds and shared lists in api/contract.py; bodies bounded; malformed identifiers and times refused | api/test_body_guard.py, api/test_row_id_range.py |
 | CWE-918 | no route takes a URL; the server calls only the GitHub API of the repository and the release files it names | policy/test_no_telemetry.py, docs/reference/api.json |
 | CWE-434 | uploads only on upload routes; a file the media probe cannot read is refused; media are never executed | api/test_body_guard.py, imports/test_unreadable_media_import.py |
-| CWE-269 | on Linux the server runs with the rights of the session user; a step that needs more rights runs through pkexec, which asks the user to authenticate, with its command as an argument list | packaging/linux/bobine.service, backend/app/host/deployment_profiles/linux_desktop.py |
+| CWE-269 | on Linux the server runs with the rights of the session user; a step that needs more rights runs through pkexec, which asks the user to authenticate, with its command passed as positional arguments to a constant sh script | packaging/linux/bobine.service, backend/app/host/deployment_profiles/linux_desktop.py |
 | CWE-200 | errors return a code and a message, without internal paths or traces | api/test_error_redaction.py |
 | CWE-693 | guards tested against the assembled application, not only alone | network/test_network_guard.py, api/test_origin_guard.py |
 
