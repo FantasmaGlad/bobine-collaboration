@@ -14,7 +14,7 @@ The changes that always need the approval of the license holder are listed in [C
 
 ## Pull requests
 
-Every change reaches main through a pull request, with the one exception named in [repositories.md](repositories.md). A pull request merges only when the required check ci-ok passes. The protection of main binds administrators too, keeps a linear history, and refuses force pushes and deletion; every repository merges by squash only. No second approval is required, because one account has write access. A pull request from another person gets its answer in its conversation; one that is not accepted is closed with the reason.
+Every change reaches main through a pull request, with the one exception named in [repositories.md](repositories.md), which also describes the protection of main, the required check ci-ok and the merge method. No second approval is required, because one account has write access. A pull request from another person gets its answer in its conversation; one that is not accepted is closed with the reason.
 
 ## Releases
 
