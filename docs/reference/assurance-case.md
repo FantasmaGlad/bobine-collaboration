@@ -18,7 +18,7 @@ Installed from a signed release and used on its local network, Bobine 7.1.0 serv
 | processes | argument lists, binaries from known folders with a logged search path fallback, timeouts | backend/tests/process/test_system_binaries.py, backend/tests/policy/test_subprocess_timeouts.py |
 | media files | the Rust media component reads metadata in its own process over a bounded line protocol | CI job media-fuzz: nine fuzz targets, 30 s each |
 | Android WebView | the BobineNative bridge acts only while the page comes from the local server | android/app/src/test/java/com/bobine/app/network/BackendEndpointTest.kt |
-| updates | on Linux, Windows and macOS, a package installs only if its SHA-256 is listed in the SHA256SUMS of its release and that list verifies against the release key embedded in the application; Android rules are in the threat model | backend/tests/updates/signature/ |
+| updates | covered by the untrusted input row of the [threat model](threat-model.md) | backend/tests/updates/signature/ |
 | publication | covered by the publication row of the [threat model](threat-model.md) | .github/workflows/ci.yml |
 
 ## Secure design principles
@@ -62,7 +62,7 @@ Bobine serves its interface and API over plain HTTP on the local network, withou
 
 Three alternatives were set aside. A self-signed certificate makes every screen show a warning, and accepting it teaches people to accept any warning. A local certificate authority needs its root installed on every device. A public name under bobine.fit with a certificate for each machine needs Internet access and a DNS entry per machine, against an offline-first design.
 
-The risk is that a device on the same local network reads the traffic or changes it in transit. These measures bound it. No credential or secret crosses the network, because Bobine has no accounts or passwords. A device that can send requests on the local network can already drive Bobine, inside the trust model, so encryption without authentication would not reduce that exposure. Clients outside the private networks are refused, DNS rebinding and cross-origin writes are refused, and the installers restrict their firewall rules to private networks. Updates do not rely on the local transport: Bobine fetches them over HTTPS with certificate verification, which test_code_policy.py keeps on, and installs them only after the checks of the updates row above.
+The risk is that a device on the same local network reads the traffic or changes it in transit. These measures bound it. No credential or secret crosses the network, because Bobine has no accounts or passwords. A device that can send requests on the local network can already drive Bobine, inside the trust model, so encryption without authentication would not reduce that exposure. Clients outside the private networks are refused, DNS rebinding and cross-origin writes are refused, and the installers restrict their firewall rules to private networks. Updates do not rely on the local transport: Bobine fetches them over HTTPS with certificate verification, which test_code_policy.py keeps on, and installs them only after the update checks of the [threat model](threat-model.md).
 
 ## Limits
 
