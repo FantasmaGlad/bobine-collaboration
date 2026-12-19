@@ -42,7 +42,7 @@ The 7.1 line receives security fixes only: no 7.1.x release carries a feature or
 | :--- | :--- |
 | user accounts, roles or profiles | one role and one interface for everyone on the local network; see the [threat model](reference/threat-model.md) |
 | telemetry | nothing leaves the machine but the update check, enforced by a test |
-| HTTPS on the local network | no certificate authority issues a certificate for a local address; the server stays on plain HTTP inside its trust model |
+| HTTPS on the local network | plain HTTP inside the trust model of the [threat model](reference/threat-model.md) |
 | migration of 7.x data to 8.0.0 | 8.0.0 reads no 7.x data and erases it, as stated above |
 | synchronization between machines or sites in 8.0.0 | one machine per club; a configuration can be copied to another machine |
 | Apple TV in 8.0.0 | tvOS is not among the platforms of 8.0.0 |
