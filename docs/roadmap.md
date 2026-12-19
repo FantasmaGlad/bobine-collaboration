@@ -23,6 +23,8 @@ Horizon: 2027, written on 2026-12-18. Nothing on this page is shipped until a re
 
 The 7.1 line receives security fixes only: no 7.1.x release carries a feature or a bug fix. The next release is Bobine 8.0.0, a major version: its API, its command line and its data format change, as the version policy of [COLLABORATION.md](../COLLABORATION.md#versions) requires for a break.
 
+8.0.0 starts empty. When it starts, it erases the settings, schedule and media that 7.x stored in the folders of the application, then opens its new storage; media that 7.x read from elsewhere, such as an external disk or a network share, are not touched.
+
 | Area | Planned for 8.0.0 |
 | :--- | :--- |
 | server | Rust on axum and tokio replaces the Python backend on every platform, Android included, with SQLite |
@@ -41,7 +43,7 @@ The 7.1 line receives security fixes only: no 7.1.x release carries a feature or
 | user accounts, roles or profiles | one role and one interface for everyone on the local network; see the [threat model](reference/threat-model.md) |
 | telemetry | nothing leaves the machine but the update check, enforced by a test |
 | HTTPS on the local network | no certificate authority issues a certificate for a local address; the server stays on plain HTTP inside its trust model |
-| migration of 7.x data to 8.0.0 | 8.0.0 starts with an empty library and its new storage format |
+| migration of 7.x data to 8.0.0 | 8.0.0 reads no 7.x data and erases it, as stated above |
 | synchronization between machines or sites in 8.0.0 | one machine per club; a configuration can be copied to another machine |
 | Apple TV in 8.0.0 | tvOS is not among the platforms of 8.0.0 |
 | encryption of stored data by Bobine | Bobine stores no personal data of members and relies on the encryption of the system |
