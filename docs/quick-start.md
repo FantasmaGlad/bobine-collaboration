@@ -20,7 +20,7 @@ On a device of the same local network, open this address in a web browser:
 http://bobine.local:1903
 ```
 
-When port 1903 is taken, Bobine uses the first free port from 1904 to 1913. Where the name bobine.local does not resolve, use the IP address of the machine with the same port. By default, Bobine answers devices of the private networks only; see the [threat model](reference/threat-model.md).
+When port 1903 is taken, Bobine uses the first free port from 1904 to 1913, then a free port assigned by the system. Where the name bobine.local does not resolve, use the IP address of the machine with the same port. By default, Bobine answers devices of the private networks only; see the [threat model](reference/threat-model.md).
 
 ## Add a video
 
