@@ -4,7 +4,7 @@ These rules apply to every Bobine repository.
 
 ## Language and writing
 
-Everything written in a repository is in English: branch names, commits, pull requests, issues, identifiers, files, workflows, jobs, comments, logs and documentation. Translations meant for users are the only exception (interface texts, French README and site pages). An existing French name is renamed in the pull request that touches it, or in a pull request of its own; a name another repository reads or that is published is renamed readers first, without a break.
+Everything written in a repository is in English: branch names, commits, identifiers, files, workflows, jobs, comments, logs and documentation. Issues and pull requests may be written in English or French. Translations meant for users are the only other exception (interface texts, French README and site pages). An existing French name is renamed in the pull request that touches it, or in a pull request of its own; a name another repository reads or that is published is renamed readers first, without a break.
 
 Write short, factual sentences. No filler, no superlatives, no marketing words. No emoji anywhere: code, interface, logs, command output, documentation, commits. No decorative symbols in documentation: no arrows, no dashes as punctuation; use a comma, a colon or a new sentence. A README has no horizontal scrolling: code lines of 80 characters at most, tables of three columns at most. Announce only what is shipped, and say where it was proven: unit tests, CI, emulator or real hardware.
 
