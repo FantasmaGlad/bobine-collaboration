@@ -1,6 +1,5 @@
 name: Mirror
 
-# Refs moved with the workflow token start no workflow: the schedule catches them.
 on:
   push:
   delete:
