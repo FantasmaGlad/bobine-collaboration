@@ -25,7 +25,7 @@
 
 ## Start here
 
-Read [docs/overview.md](docs/overview.md), then [docs/status.md](docs/status.md) and [docs/roadmap.md](docs/roadmap.md). [COLLABORATION.md](COLLABORATION.md) holds the rules every change follows, in every repository.
+To install Bobine and play a first video, follow [docs/quick-start.md](docs/quick-start.md). Read [docs/overview.md](docs/overview.md), then [docs/status.md](docs/status.md) and [docs/roadmap.md](docs/roadmap.md). [COLLABORATION.md](COLLABORATION.md) holds the rules every change follows, in every repository.
 
 ## Working together
 
