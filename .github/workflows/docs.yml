@@ -89,6 +89,7 @@ jobs:
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: ${{ runner.temp }}/site
+          retention-days: 1
 
   workflow-checks:
     name: Workflow checks (actionlint, zizmor)
@@ -174,7 +175,7 @@ jobs:
 
   deploy:
     name: deploy
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: [build, ci-ok]
     runs-on: ubuntu-24.04
     timeout-minutes: 10

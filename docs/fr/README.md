@@ -25,7 +25,7 @@
 
 ## Par où commencer
 
-Lire [docs/overview.md](../overview.md), puis [docs/status.md](../status.md) et [docs/roadmap.md](../roadmap.md). [COLLABORATION.md](../../COLLABORATION.md) contient les règles que suit chaque changement, dans chaque dépôt. Les documents sont rédigés en anglais.
+Pour installer Bobine et lire une première vidéo : [docs/quick-start.md](../quick-start.md). Lire [docs/overview.md](../overview.md), puis [docs/status.md](../status.md) et [docs/roadmap.md](../roadmap.md). [COLLABORATION.md](../../COLLABORATION.md) contient les règles que suit chaque changement, dans chaque dépôt. Les documents sont rédigés en anglais.
 
 ## Travailler ensemble
 
