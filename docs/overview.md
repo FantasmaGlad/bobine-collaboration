@@ -29,7 +29,7 @@ Three fixed, isolated outputs: Wired (cable), Network 1 (network) and Network 2 
 | Browsers | feature detection, never the user agent; every stream route answers Range, If-Range, 416 and ETag; no /api route returns HTML; the original video is never modified |
 | Updates | Stable compares versions, Beta and Canary compare commits; SHA-256 required; a scheduled update waits for the end of playback; no automatic rollback |
 | Configuration | JSON export and import per family, uid as identity, atomic apply, dry run by default, prune only on request |
-| Network | port 1903, fallback 1904 to 1913; mDNS name bobine.local, then bobine-2 to bobine-9; every action goes through REST, never WebSocket alone |
+| Network | port 1903, fallback 1904 to 1913, then a port assigned by the system; mDNS name bobine.local, then bobine-2 to bobine-9; every action goes through REST, never WebSocket alone |
 | Privacy | zero telemetry, enforced by a test |
 
 ## Trust model
