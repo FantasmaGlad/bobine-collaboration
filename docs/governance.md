@@ -18,7 +18,7 @@ Every change reaches main through a pull request, with the one exception named i
 
 ## Releases
 
-From the next Stable release on, a Stable release of Bobine is published from an annotated tag VX.Y.Z signed with the key of [SECURITY.md](../SECURITY.md); the tags V7.0.0 and V7.1.0 are lightweight tags. A repository rule lets only an administrator create, move or delete a V tag. Before any publication, CI checks that the tag verifies against the key in docs/security of Bobine, that its commit is on main and that it matches the VERSION file of that commit (scripts/ci/verify-release-tag.py). The publication then waits for the approval of the license holder in the stable-release environment, which accepts main and V tags only.
+From the next Stable release on, a Stable release of Bobine is published from an annotated tag VX.Y.Z signed with the key published at [security.bobine.fit](https://security.bobine.fit); the tags V7.0.0 and V7.1.0 are lightweight tags. A repository rule lets only an administrator create, move or delete a V tag. Before any publication, CI checks that the tag verifies against the key in docs/security of Bobine, that its commit is on main and that it matches the VERSION file of that commit (scripts/ci/verify-release-tag.py). The publication then waits for the approval of the license holder in the stable-release environment, which accepts main and V tags only.
 
 ## Roles
 
