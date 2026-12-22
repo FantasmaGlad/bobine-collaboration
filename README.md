@@ -23,6 +23,10 @@
   <img src="docs/icons/gitea.svg" width="16" height="16" valign="middle" alt="Gitea">&nbsp;Backup copy: <a href="https://gitea.com/FantasmaGlad/bobine-collaboration">Gitea</a>
 </p>
 
+## What it does
+
+This repository holds the documentation of the Bobine project, published at [docs.bobine.fit](https://docs.bobine.fit): how to install Bobine and play a first video, how it is built, what is released and planned, the rules every change follows, and the security analysis.
+
 ## Start here
 
 To install Bobine and play a first video, follow [docs/quick-start.md](docs/quick-start.md). Read [docs/overview.md](docs/overview.md), then [docs/status.md](docs/status.md) and [docs/roadmap.md](docs/roadmap.md). [COLLABORATION.md](COLLABORATION.md) holds the rules every change follows, in every repository.

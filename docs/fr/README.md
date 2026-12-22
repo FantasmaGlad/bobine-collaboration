@@ -23,6 +23,10 @@
   <img src="../icons/gitea.svg" width="16" height="16" valign="middle" alt="Gitea">&nbsp;Copie de secours : <a href="https://gitea.com/FantasmaGlad/bobine-collaboration">Gitea</a>
 </p>
 
+## Ce que fait ce dépôt
+
+Ce dépôt contient la documentation du projet Bobine, publiée en anglais sur [docs.bobine.fit](https://docs.bobine.fit) : installer Bobine et lire une première vidéo, sa construction, ce qui est publié et prévu, les règles suivies par chaque changement, et l'analyse de sécurité.
+
 ## Par où commencer
 
 Pour installer Bobine et lire une première vidéo : [docs/quick-start.md](../quick-start.md). Lire [docs/overview.md](../overview.md), puis [docs/status.md](../status.md) et [docs/roadmap.md](../roadmap.md). [COLLABORATION.md](../../COLLABORATION.md) contient les règles que suit chaque changement, dans chaque dépôt. Les documents sont rédigés en anglais.
