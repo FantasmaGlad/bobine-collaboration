@@ -32,6 +32,16 @@ From V7.1.1 on, a Stable release of Bobine is published from an annotated tag VX
 
 The GitHub account FantasmaGlad is the only account with write or administration access to the six repositories. CI jobs reach the package signing key and the Android signing key only through the package-signing and android-signing environments, which accept main and V tags only. Dependabot opens pull requests for dependency updates; they follow the same check as any other pull request.
 
+## Access
+
+An account receives write access only after the license holder has reviewed its past contributions, confirmed who holds it and had it confirm that two-factor authentication is on. It receives the lowest role that the work needs. Access is removed when the work ends.
+
+## Secrets
+
+The signing keys, the deploy keys and the backup copy tokens used by CI live in GitHub environments that accept main and V tags only. The other tokens are GitHub secrets, which a pull request from a fork never receives. No secret is stored in a repository, and push protection refuses a known secret pattern. The license holder is the only person who can change a secret.
+
+A secret is replaced at once when it may have been exposed, and when a person or a service that held it loses its access. A token expires after one year at most. An OpenPGP key is renewed or replaced before its expiry date, and the change is listed in the key history of [SECURITY.md](https://github.com/FantasmaGlad/Bobine/blob/main/docs/SECURITY.md#key-history). The Android signing key is replaced only after an exposure, because installed copies check updates against it.
+
 ## Bus factor
 
 The bus factor of the project is 1: one person writes, merges and releases the code.
