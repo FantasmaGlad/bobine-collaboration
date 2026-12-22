@@ -1,6 +1,6 @@
 # Overview
 
-Bobine is offline-first video playout, member kiosk, coach console and club radio for gyms and studios. One machine on the local network drives the screens and the sound of the rooms: pre-recorded classes, a coach screen, a cinema mode, a radio and signage loops, scheduled or driven by hand. No account, no telemetry. It ships for Linux, Windows, macOS, Android and Android TV, with a command line, bobine, that does everything the interface does. License: AGPL-3.0.
+Bobine is offline-first video playout, member kiosk, coach console and club radio for gyms and studios. One machine on the local network drives the screens and the sound of the rooms: pre-recorded classes, a coach screen, a cinema mode, a radio and signage loops, scheduled or driven by hand. No account, no telemetry. It ships for Linux, Windows, macOS, Android and Android TV, with a command line, bobine, that does everything the interface does. License: MIT, and AGPL-3.0 for the releases up to 7.1.0.
 
 ## How it is built
 
