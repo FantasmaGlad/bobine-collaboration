@@ -28,6 +28,8 @@ A pull request is merged only when the required check ci-ok, which gathers every
 
 Every fixed bug gets a regression test that failed before the fix. A move of code passes the full suite, and a split is proven by comparing old and new behavior. A validation that needs hardware nobody has is declared not done, never passed.
 
+A review reads the whole difference, tests included, and checks that the change does one thing, that each new input is bounded, that a failure is logged or stops the operation, that a test fails without the change, and that no test, lint rule or threshold is weakened. A finding that loses data or opens a security hole blocks the merge.
+
 Each pull request touching the network, files, processes, uploads, updates, the native bridge or response headers answers four questions in its description: which new input, which bound, which failure and how it is logged, which test proves it.
 
 ## Code hygiene
