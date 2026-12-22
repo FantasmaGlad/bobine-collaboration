@@ -16,9 +16,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  gitlab:
+  gitea:
     if: github.repository_owner == 'FantasmaGlad' && github.actor != 'dependabot[bot]' && github.ref == 'refs/heads/main'
-    uses: ./.github/workflows/gitlab-mirror.yml # zizmor: ignore[self-repository] actionlint 1.7.12 rejects uses: $/ (rhysd/actionlint#711)
+    uses: ./.github/workflows/gitea-mirror.yml # zizmor: ignore[self-repository] actionlint 1.7.12 rejects uses: $/ (rhysd/actionlint#711)
     permissions: {}
     secrets:
-      GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+      GITEA_TOKEN: ${{ secrets.GITEA_TOKEN }}

@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="../icons/gitlab.svg" width="16" height="16" valign="middle" alt="GitLab">&nbsp;Copie de secours : <a href="https://gitlab.com/FantasmaGlad/bobine-collaboration">GitLab</a>
+  <img src="../icons/gitea.svg" width="16" height="16" valign="middle" alt="Gitea">&nbsp;Copie de secours : <a href="https://gitea.com/FantasmaGlad/bobine-collaboration">Gitea</a>
 </p>
 
 ## Par où commencer
