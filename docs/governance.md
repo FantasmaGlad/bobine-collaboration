@@ -36,6 +36,10 @@ The GitHub account FantasmaGlad is the only account with write or administration
 
 The bus factor of the project is 1: one person writes, merges and releases the code.
 
+## Continuity
+
+A written procedure describes how to take over the project. A trusted person keeps it offline, together with the access and the keys it calls for, and uses it only if the license holder can no longer maintain the project. It covers the issues, the acceptance of changes and the publication of releases.
+
 ## Changes to this page
 
 This page changes through a pull request to this repository, like any other document.
