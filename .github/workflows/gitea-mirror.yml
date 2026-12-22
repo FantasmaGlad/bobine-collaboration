@@ -30,9 +30,11 @@ jobs:
       - name: Copy branches and tags
         env:
           GITEA_TOKEN: ${{ secrets.GITEA_TOKEN }}
-          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_COUNT: "2"
           GIT_CONFIG_KEY_0: credential.https://gitea.com.helper
           GIT_CONFIG_VALUE_0: '!f() { echo username=FantasmaGlad; echo "password=${GITEA_TOKEN}"; }; f'
+          GIT_CONFIG_KEY_1: pack.useSparse
+          GIT_CONFIG_VALUE_1: "false"
           PAGES_SNAPSHOT: ${{ inputs.pages-snapshot }}
           PART_BYTES: "50000000"
           GIT_AUTHOR_NAME: github-actions[bot]
@@ -45,7 +47,6 @@ jobs:
           upload_part() {
             part=$(pages commit-tree "$(pages write-tree)" ${part:+-p "$part"} -m "chore(pages): upload a part of the gh-pages tree")
             pages push --quiet --force mirror "$part:refs/heads/gh-pages-upload"
-            pages read-tree --empty
             size=0
           }
           copy_pages_snapshot() {
