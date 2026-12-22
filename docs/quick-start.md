@@ -1,6 +1,6 @@
 # Quick start
 
-This guide takes Bobine 7.1.0, the latest Stable release, from installation to a video playing on a screen. It needs one computer or Android TV on a local network, and a video file.
+This guide takes Bobine 7.1.1, the latest Stable release, from installation to a video playing on a screen. It needs one computer or Android TV on a local network, and a video file.
 
 ## Install
 
