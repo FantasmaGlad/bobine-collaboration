@@ -1,6 +1,6 @@
 # Repositories
 
-Every repository lives under github.com/FantasmaGlad, with a public backup copy under gitlab.com/FantasmaGlad pushed by its mirror workflow. Merged branches are deleted. main takes changes through pull requests only, requires the check ci-ok, keeps a linear history, binds administrators too and refuses force pushes and deletion. Every repository merges by squash only. ci-ok gathers every check that applies to a change, CodeQL and the workflow checks actionlint and zizmor included. The one direct push is the cask of homebrew-bobine, written to main by its update workflow with a deploy key.
+Every repository lives under github.com/FantasmaGlad, with a public backup copy under gitea.com/FantasmaGlad for five of the six: the mirror workflow pushes the branches and tags, then fails if they differ from GitHub. The copy of bobine-packages holds the current tree of gh-pages without its history. bobine-security has no copy: its page is rebuilt from its source. Merged branches are deleted. main takes changes through pull requests only, requires the check ci-ok, keeps a linear history, binds administrators too and refuses force pushes and deletion. Every repository merges by squash only. ci-ok gathers every check that applies to a change, CodeQL and the workflow checks actionlint and zizmor included. The one direct push is the cask of homebrew-bobine, written to main by its update workflow with a deploy key.
 
 | Repository | Content | License |
 | :--- | :--- | :--- |

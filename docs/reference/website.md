@@ -7,7 +7,7 @@ bobine.fit is a static site, Vite, React and TypeScript rendered to dist/ at bui
 | assembly | src/app/ | App, entry point, prerender |
 | visual base | src/styles/ | tokens (light and dark slate, contrast of at least 7:1), reset |
 | routing | src/routing/ | routes, metadata, links, not found page |
-| frame | src/chrome/ | header and footer with the GitHub and GitLab marks |
+| frame | src/chrome/ | header and footer with the GitHub and Gitea marks |
 | home | src/features/home/ | release data, download counts, platform table, terminal install |
 | reference | src/features/reference/ | command and API reference read from Bobine at the latest Stable tag |
 | legal | src/features/legal/ | legal notice and privacy |

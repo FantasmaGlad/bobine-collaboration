@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/icons/gitlab.svg" width="16" height="16" valign="middle" alt="GitLab">&nbsp;Backup copy: <a href="https://gitlab.com/FantasmaGlad/bobine-collaboration">GitLab</a>
+  <img src="docs/icons/gitea.svg" width="16" height="16" valign="middle" alt="Gitea">&nbsp;Backup copy: <a href="https://gitea.com/FantasmaGlad/bobine-collaboration">Gitea</a>
 </p>
 
 ## Start here

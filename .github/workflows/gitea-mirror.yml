@@ -1,0 +1,95 @@
+name: Gitea mirror
+
+on:
+  workflow_call:
+    inputs:
+      pages-snapshot:
+        description: Copy the current tree of gh-pages as one commit, uploaded in parts, for a history too large for the mirror
+        type: boolean
+        default: false
+    secrets:
+      GITEA_TOKEN:
+        required: false
+
+permissions: {}
+
+jobs:
+  gitea:
+    name: Copy to Gitea
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions: {}
+    environment:
+      name: gitea-mirror
+      deployment: false
+    env:
+      SOURCE: https://github.com/${{ github.repository }}.git
+      TARGET: https://gitea.com/FantasmaGlad/${{ github.event.repository.name }}.git
+    steps:
+      - name: Copy branches and tags
+        env:
+          GITEA_TOKEN: ${{ secrets.GITEA_TOKEN }}
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: credential.https://gitea.com.helper
+          GIT_CONFIG_VALUE_0: '!f() { echo username=FantasmaGlad; echo "password=${GITEA_TOKEN}"; }; f'
+          PAGES_SNAPSHOT: ${{ inputs.pages-snapshot }}
+          PART_BYTES: "50000000"
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          set -euo pipefail
+          pages() { git -C pages.git "$@"; }
+          upload_part() {
+            part=$(pages commit-tree "$(pages write-tree)" ${part:+-p "$part"} -m "chore(pages): upload a part of the gh-pages tree")
+            pages push --quiet --force mirror "$part:refs/heads/gh-pages-upload"
+            pages read-tree --empty
+            size=0
+          }
+          copy_pages_snapshot() {
+            local GIT_AUTHOR_DATE GIT_COMMITTER_DATE GIT_INDEX_FILE="$PWD/pages.index"
+            local base commit part="" size=0 mode blob path bytes
+            git init --bare --quiet pages.git
+            pages remote add mirror "$TARGET"
+            pages fetch --quiet --depth 1 "$SOURCE" refs/heads/gh-pages
+            commit=$(pages rev-parse FETCH_HEAD)
+            GIT_AUTHOR_DATE=$(pages log -1 --format=%cI "$commit")
+            GIT_COMMITTER_DATE=$GIT_AUTHOR_DATE
+            export GIT_AUTHOR_DATE GIT_COMMITTER_DATE GIT_INDEX_FILE
+            pages update-ref refs/heads/gh-pages \
+              "$(pages commit-tree "$commit^{tree}" -m "chore(pages): copy the gh-pages tree of $commit")"
+            base=$(pages mktree < /dev/null)
+            if [ -n "$(git ls-remote "$TARGET" refs/heads/gh-pages)" ]; then
+              pages fetch --quiet --filter=blob:none mirror refs/heads/gh-pages
+              base=$(pages rev-parse 'FETCH_HEAD^{tree}')
+            fi
+            pages diff-tree -r -z --no-renames --diff-filter=AMT "$base" "$commit" > pages.changes
+            while IFS=' ' read -r -d '' _ mode _ blob _ && IFS= read -r -d '' path; do
+              bytes=$(pages cat-file -s "$blob")
+              if (( size > 0 && size + bytes > PART_BYTES )); then upload_part; fi
+              pages update-index --add --cacheinfo "$mode,$blob,$path"
+              size=$(( size + bytes ))
+            done < pages.changes
+            if (( size > 0 )); then upload_part; fi
+            pages push --quiet --force mirror refs/heads/gh-pages:refs/heads/gh-pages
+          }
+          refs=('+refs/heads/*:refs/heads/*' '+refs/tags/*:refs/tags/*')
+          git init --bare --quiet repository.git
+          if [ "$PAGES_SNAPSHOT" = true ]; then
+            git -C repository.git fetch --quiet "$SOURCE" "${refs[@]}" '^refs/heads/gh-pages'
+            copy_pages_snapshot
+            git -C repository.git fetch --quiet ../pages.git '+refs/heads/gh-pages:refs/heads/gh-pages'
+            [ "$(git -C repository.git rev-parse refs/heads/gh-pages)" = "$(pages rev-parse refs/heads/gh-pages)" ]
+          else
+            git -C repository.git fetch --quiet "$SOURCE" "${refs[@]}"
+          fi
+          git -C repository.git push --prune "$TARGET" "${refs[@]}"
+      - name: Compare the copy with GitHub
+        run: |
+          set -euo pipefail
+          git -C repository.git for-each-ref --format='%(objectname)%09%(refname)' refs/heads refs/tags | LC_ALL=C sort > github.refs
+          git ls-remote --refs --heads --tags "$TARGET" | LC_ALL=C sort > gitea.refs
+          diff --unified github.refs gitea.refs
+          echo "$(wc -l < gitea.refs) branches and tags identical on GitHub and Gitea"

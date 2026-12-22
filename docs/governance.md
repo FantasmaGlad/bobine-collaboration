@@ -28,7 +28,7 @@ From the next Stable release on, a Stable release of Bobine is published from an
 | release publisher | signs Stable tags, approves their publication | license holder |
 | security contact | private reports, fixes and advisories, as in [SECURITY.md](../SECURITY.md) | license holder |
 | conduct contact | reports and enforcement of the [code of conduct](../CODE_OF_CONDUCT.md) | license holder |
-| administrator | settings of the six repositories and their GitLab copies, the bobine.fit domain and its DNS, the signing keys | license holder |
+| administrator | settings of the six repositories and their Gitea copies, the bobine.fit domain and its DNS, the signing keys | license holder |
 
 The GitHub account FantasmaGlad is the only account with write or administration access to the six repositories. CI jobs reach the package signing key and the Android signing key only through the package-signing and android-signing environments, which accept main and V tags only. Dependabot opens pull requests for dependency updates; they follow the same check as any other pull request.
 

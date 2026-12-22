@@ -68,4 +68,4 @@ Report a vulnerability privately, as described in [SECURITY.md](SECURITY.md), ne
 
 Everything versioned is readable by everyone, history included: never a secret, a personal address, a local IP or an operations detail. Licenses: Bobine is AGPL-3.0; BobineWeb, bobine-packages, homebrew-bobine and bobine-security are published for reading only; this repository is MIT.
 
-Public documentation stays minimal in every other repository: a short README, and docs/ limited to release notes, generated reference, security and community files. Every repository has a public backup copy at gitlab.com/FantasmaGlad, pushed from GitHub Actions, named on one discreet line at the top of its README.
+Public documentation stays minimal in every other repository: a short README, and docs/ limited to release notes, generated reference, security and community files. Every repository except bobine-security, whose page is rebuilt from its source, has a public backup copy at gitea.com/FantasmaGlad, pushed from GitHub Actions, compared with GitHub after each push and named on one discreet line at the top of its README.
