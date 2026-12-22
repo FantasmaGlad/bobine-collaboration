@@ -1,10 +1,10 @@
 # Assurance case
 
-This page argues that Bobine 7.1.0 meets its security requirements, and names the evidence behind each step: a file of the Bobine repository, a test, or a CI job. The assets, the trust model and what lies outside it are in the [threat model](threat-model.md); this page builds on it without repeating it.
+This page argues that Bobine 7.1.1 meets its security requirements, and names the evidence behind each step: a file of the Bobine repository, a test, or a CI job. The assets, the trust model and what lies outside it are in the [threat model](threat-model.md); this page builds on it without repeating it.
 
 ## Claim
 
-Installed from a signed release and used on its local network, Bobine 7.1.0 serves no client outside the private networks, accepts no write from a page of another origin, writes nothing outside its data folders, runs no process on an unchecked input, and installs no update whose signature or digest fails.
+Installed from a signed release and used on its local network, Bobine 7.1.1 serves no client outside the private networks, accepts no write from a page of another origin, writes nothing outside its data folders, runs no process on an unchecked input, and installs no update whose signature or digest fails.
 
 ## Trust boundaries
 
@@ -28,7 +28,7 @@ Installed from a signed release and used on its local network, Bobine 7.1.0 serv
 | economy of mechanism | one server process; no accounts, sessions or passwords to store or check |
 | fail-safe defaults | a client outside the private networks is refused unless named; a configuration import is a dry run unless confirmed; an update is cancelled at the first failed check |
 | complete mediation | every HTTP and WebSocket request passes the network guard first (test_guard_is_outermost_middleware) and the origin guard |
-| open design | source under AGPL-3.0; threat model, keys and fingerprints published; no protection depends on a hidden design |
+| open design | source under the MIT license; threat model, keys and fingerprints published; no protection depends on a hidden design |
 | separation of privilege | a Stable release needs a signed tag that CI verifies and a separate approval in the stable-release environment |
 | least privilege | on Linux the server runs as a systemd user service of the session; workflows read only by default and get write permissions per job; signing keys sit in environments limited to main and V tags |
 | least common mechanism | each Rust component and each ffmpeg call runs in its own child process |
@@ -66,4 +66,4 @@ The risk is that a device on the same local network reads the traffic or changes
 
 ## Limits
 
-This argument rests on the tests and CI jobs it names; no external audit has reviewed it. Access from outside the local network is outside the trust model and requires an authentication that Bobine 7.1.0 does not provide.
+This argument rests on the tests and CI jobs it names; no external audit has reviewed it. Access from outside the local network is outside the trust model and requires an authentication that Bobine 7.1.1 does not provide.
