@@ -4,14 +4,14 @@ Every repository lives under github.com/FantasmaGlad, with a public backup copy 
 
 | Repository | Content | License |
 | :--- | :--- | :--- |
-| [Bobine](https://github.com/FantasmaGlad/Bobine) | application: backend, frontend, Android, Rust components, packaging, CI | AGPL-3.0 |
-| [BobineWeb](https://github.com/FantasmaGlad/BobineWeb) | the bobine.fit website, static Vite and React pages rendered at build time | read only |
-| [bobine-packages](https://github.com/FantasmaGlad/bobine-packages) | signed APT, DNF and pacman repositories on gh-pages, the packages.bobine.fit portal on main, the daily download count on the compteurs branch | read only |
-| [homebrew-bobine](https://github.com/FantasmaGlad/homebrew-bobine) | Homebrew tap with the bobine cask | read only |
-| [bobine-security](https://github.com/FantasmaGlad/bobine-security) | the security.bobine.fit disclosure page, its key and security.txt, checked against the copies on bobine.fit | read only |
+| [Bobine](https://github.com/FantasmaGlad/Bobine) | application: backend, frontend, Android, Rust components, packaging, CI | MIT |
+| [BobineWeb](https://github.com/FantasmaGlad/BobineWeb) | the bobine.fit website, static Vite and React pages rendered at build time | MIT |
+| [bobine-packages](https://github.com/FantasmaGlad/bobine-packages) | signed APT, DNF and pacman repositories on gh-pages, the packages.bobine.fit portal on main, the daily download count on the compteurs branch | MIT |
+| [homebrew-bobine](https://github.com/FantasmaGlad/homebrew-bobine) | Homebrew tap with the bobine cask | MIT |
+| [bobine-security](https://github.com/FantasmaGlad/bobine-security) | the security.bobine.fit disclosure page, its key and security.txt, checked against the copies on bobine.fit | MIT |
 | [bobine-collaboration](https://github.com/FantasmaGlad/bobine-collaboration) | this documentation, published at docs.bobine.fit | MIT |
 
-Read only means the source is public for reading; no license grants reuse.
+The releases of Bobine up to 7.1.0 stay under AGPL-3.0. The Bobine name and logos are not licensed: unmodified copies keep them, a modified version distributed to others carries another name, as [NOTICE.md](https://github.com/FantasmaGlad/Bobine/blob/main/docs/NOTICE.md) states.
 
 ## How the pieces connect
 

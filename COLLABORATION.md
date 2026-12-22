@@ -46,7 +46,7 @@ A pure core, categories, implementations. Rules and calculations live in pure fu
 
 Thin edges: routes, commands and components translate only. A business rule is written once and every interface (API, bobine command, frontend, Android, site) uses it. A shared value lives in one place. Data drives lists and choices.
 
-A reassigned variable and its readers stay in the same module. No swallowed error: a tolerated failure is logged, a failure that would leave a wrong state stops the operation. No new dependency without a written justification (need, alternatives, maintenance, license compatible with AGPL-3.0, weight on each profile) and the agreement of the license holder.
+A reassigned variable and its readers stay in the same module. No swallowed error: a tolerated failure is logged, a failure that would leave a wrong state stops the operation. No new dependency without a written justification (need, alternatives, maintenance, license compatible with distribution under MIT, weight on each profile) and the agreement of the license holder.
 
 ## Platforms
 
@@ -66,6 +66,6 @@ Report a vulnerability privately, as described in [SECURITY.md](SECURITY.md), ne
 
 ## Public repositories
 
-Everything versioned is readable by everyone, history included: never a secret, a personal address, a local IP or an operations detail. Licenses: Bobine is AGPL-3.0; BobineWeb, bobine-packages, homebrew-bobine and bobine-security are published for reading only; this repository is MIT.
+Everything versioned is readable by everyone, history included: never a secret, a personal address, a local IP or an operations detail. Every repository is under the MIT license; the Bobine name and logos are not licensed.
 
 Public documentation stays minimal in every other repository: a short README, and docs/ limited to release notes, generated reference, security and community files. Every repository except bobine-security, whose page is rebuilt from its source, has a public backup copy at gitea.com/FantasmaGlad, pushed from GitHub Actions, compared with GitHub after each push and named on one discreet line at the top of its README.
